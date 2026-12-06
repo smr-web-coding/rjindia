@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, viewport-fit=cover">
 <title>R.J. INDIA WASTE MANAGEMENT | Old AC, Fridge, TV & Scrap Pickup, Lucknow</title>
 <meta name="description" content="R.J. INDIA WASTE MANAGEMENT, Lucknow: old AC, fridge, computer, CPU, monitor, TV, washing machine, cooler and home appliance scrap. Street pickup and society pickup.">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#f4fbf7">
 <meta property="og:title" content="R.J. INDIA WASTE MANAGEMENT">
 <meta property="og:description" content="Responsible Scrap Collection. Sustainable Future. All types of scrap dealing in Lucknow, U.P.">
 <meta property="og:type" content="website">
@@ -15,7 +15,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"LocalBusiness","name":"R.J. INDIA WASTE MANAGEMENT","email":["rjindia191@gmail.com","indianscrap.in@gmail.com"],"telephone":"+917080170177","address":{"@type":"PostalAddress","streetAddress":"Plot No. 33 & 34, Raheem Nagar Dudauli, Sitapur Road","addressLocality":"Lucknow","addressRegion":"Uttar Pradesh","postalCode":"226021","addressCountry":"IN"},"description":"All types of scrap dealing and waste management."}
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"R.J. INDIA WASTE MANAGEMENT","email":["rjindiawastemanagement@gmail.com","indianscrap.in@gmail.com"],"telephone":"+917080170177","address":{"@type":"PostalAddress","streetAddress":"Plot No. 33 & 34, Raheem Nagar Dudauli, Sitapur Road","addressLocality":"Lucknow","addressRegion":"Uttar Pradesh","postalCode":"226021","addressCountry":"IN"},"description":"All types of scrap dealing and waste management."}
 </script>
 <style>
 :root{
@@ -116,7 +116,11 @@ h2 em,h1 em{font-family:var(--serif);font-style:italic;font-weight:400;color:var
 .burger[aria-expanded=true] span:nth-child(3){top:23px;transform:rotate(-45deg)}
 .drawer-ov{position:fixed;inset:0;background:rgba(255,255,255,.55);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);z-index:1200;opacity:0;visibility:hidden;transition:.4s}
 .drawer-ov.show{opacity:1;visibility:visible}
-.drawer{position:fixed;top:0;right:0;height:100dvh;width:min(440px,100vw);background:#fff;z-index:1250;transform:translateX(105%);visibility:hidden;transition:transform .6s cubic-bezier(.77,0,.18,1),visibility 0s linear .6s;box-shadow:-30px 0 80px -30px rgba(28,33,40,.3);display:flex;flex-direction:column;padding:96px 34px 28px;overflow-y:auto}
+.drawer{position:fixed;top:0;right:0;height:100dvh;width:min(440px,100vw);background:#fff;z-index:1250;transform:translateX(105%);visibility:hidden;transition:transform .6s cubic-bezier(.77,0,.18,1),visibility 0s linear .6s;box-shadow:-30px 0 80px -30px rgba(28,33,40,.3);display:flex;flex-direction:column;padding:158px 34px 28px;overflow-y:auto}
+.dh{position:absolute;top:22px;left:24px;right:84px;display:flex;align-items:center;gap:12px}
+.dh svg{width:42px;height:42px;flex:none}
+.dh b{display:block;font:800 17px/1.1 var(--head);letter-spacing:.02em}
+.dh small{display:block;font:600 8.5px/1.2 var(--head);letter-spacing:.18em;color:var(--green-d);margin-top:3px}
 .drawer.show{transform:none;visibility:visible;transition:transform .6s cubic-bezier(.77,0,.18,1),visibility 0s}
 .drawer nav a{display:flex;justify-content:space-between;align-items:center;font:600 clamp(1.2rem,4.6vw,1.55rem) var(--body);padding:14px 0;border-bottom:1px solid var(--line);opacity:0;transform:translateX(30px);transition:opacity .5s,transform .5s,color .3s}
 .drawer.show nav a{opacity:1;transform:none}
@@ -294,7 +298,13 @@ h2 em,h1 em{font-family:var(--serif);font-style:italic;font-weight:400;color:var
 .t-card{height:auto;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:30px;box-shadow:var(--shadow-s);display:flex;flex-direction:column;gap:14px;user-select:none}
 .t-card .q{font-size:1.02rem;color:var(--ink)}
 .t-card .who{font:700 .95rem var(--head);color:var(--red)}
-.t-card.cta-card{background:linear-gradient(160deg,#fff,#eef8f1)}
+.t-card.cta-card{background:linear-gradient(160deg,#fff,#eef8f1);position:relative;cursor:pointer;transition:transform .4s,box-shadow .4s}
+.t-card.cta-card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.t-card.cta-card:hover .ico{background:var(--red);color:#fff}
+.t-card.cta-card .ico{transition:.3s}
+.more.stretch::after{content:"";position:absolute;inset:0;border-radius:var(--r);z-index:1}
+.more.x2{position:relative;z-index:2;margin-top:0}
+.em2{font-size:.88rem;font-weight:600;color:var(--ink);line-height:1.6}
 .t-card h3{font-size:1.2rem}
 .t-card p{color:var(--grey);font-size:.94rem;flex:1}
 
@@ -420,6 +430,110 @@ footer li a{transition:color .3s}footer li a:hover{color:var(--red)}
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
   .marq div{animation:none}
 }
+
+/* ===== THEME: light + neon ===== */
+:root{--bg:#f4fbf7;--bg2:#e6f7ee;--line:#d6eadf;--neon:#19f58b;--neon-r:#ff2e63;--neon-b:#35d6ff;--neon-v:#a56bff;--dark:#0c1713}
+body{background:radial-gradient(900px 600px at 100% 0,rgba(53,214,255,.14),transparent 60%),radial-gradient(900px 700px at 0 45%,rgba(165,107,255,.09),transparent 60%),radial-gradient(900px 700px at 100% 85%,rgba(25,245,139,.12),transparent 60%),var(--bg)}
+.alt{background:linear-gradient(180deg,rgba(25,245,139,.09),rgba(165,107,255,.08))}
+.story{background:transparent}
+.sky-a{background:linear-gradient(#bfe9ff 0,#e3f6ff 45%,#f4fffa 80%)}
+.hero{background:radial-gradient(1000px 650px at 85% 8%,rgba(25,245,139,.30),transparent 60%),radial-gradient(900px 600px at 0 100%,rgba(255,46,99,.18),transparent 55%),radial-gradient(700px 500px at 45% 0,rgba(53,214,255,.20),transparent 60%),var(--bg)}
+.nav.solid{background:rgba(244,251,247,.78)}
+.eyebrow::before{background:linear-gradient(90deg,var(--neon-r),var(--neon));box-shadow:0 0 10px var(--neon)}
+h2 em,h1 em{text-shadow:0 0 22px rgba(25,245,139,.55)}
+.scroll-bar{background:linear-gradient(90deg,var(--neon-r),var(--neon),var(--neon-b));box-shadow:0 0 10px var(--neon)}
+
+/* buttons */
+.btn.primary{background:linear-gradient(135deg,#ff2e63,#d62839);box-shadow:0 0 0 1px rgba(255,46,99,.25),0 12px 30px -10px rgba(255,46,99,.7),0 0 24px rgba(255,46,99,.35)}
+.btn.primary:hover{background:linear-gradient(135deg,#ff4d7d,#e0263c);box-shadow:0 0 0 1px rgba(255,46,99,.4),0 14px 34px -10px rgba(255,46,99,.85),0 0 36px rgba(255,46,99,.55)}
+.btn.green{background:linear-gradient(135deg,#19c96f,#2FA14F);box-shadow:0 12px 30px -10px rgba(25,245,139,.8),0 0 24px rgba(25,245,139,.4)}
+.btn.green:hover{background:linear-gradient(135deg,#22e07f,#25b45a);box-shadow:0 14px 34px -10px rgba(25,245,139,.95),0 0 36px rgba(25,245,139,.65)}
+.btn.ghost{background:rgba(255,255,255,.78)}
+.btn.ghost:hover{border-color:var(--neon);box-shadow:0 0 0 1px var(--neon),0 0 22px rgba(25,245,139,.45)}
+.circle-btn:hover{background:var(--dark);border-color:var(--dark);color:var(--neon);box-shadow:0 0 18px rgba(25,245,139,.55)}
+
+/* marquee + chips */
+.marq{background:var(--dark);color:var(--neon);text-shadow:0 0 12px rgba(25,245,139,.7)}
+.marq span::after{color:var(--neon-r);text-shadow:0 0 10px var(--neon-r)}
+.fchip{background:rgba(255,255,255,.85)}
+.fchip:hover{border-color:var(--neon);box-shadow:0 0 14px rgba(25,245,139,.35)}
+.fchip.on{background:var(--dark);border-color:var(--dark);color:var(--neon);box-shadow:0 0 16px rgba(25,245,139,.5)}
+.tag{background:rgba(25,245,139,.18);color:#0a7a3d}
+.hero-pag .swiper-pagination-bullet-active{box-shadow:0 0 16px rgba(255,46,99,.35)}
+.swiper-scrollbar-drag{background:linear-gradient(90deg,var(--neon-r),var(--neon))!important}
+.story-dots i.on{background:var(--neon-r);box-shadow:0 0 10px var(--neon-r)}
+
+/* panels, tiles, cards */
+.hero-art,.about-panel{background:linear-gradient(160deg,rgba(25,245,139,.24),rgba(53,214,255,.18) 55%,rgba(255,46,99,.16));box-shadow:var(--shadow),0 0 0 1px rgba(25,245,139,.35),0 0 44px rgba(25,245,139,.25)}
+.ap>div{background:rgba(255,255,255,.92);border-color:rgba(25,245,139,.3)}
+.ap>div:hover{border-color:var(--neon);box-shadow:0 0 0 1px var(--neon),0 0 22px rgba(25,245,139,.45)}
+.tile{background:linear-gradient(150deg,rgba(25,245,139,.22),rgba(53,214,255,.14) 55%,rgba(255,46,99,.16))}
+.sv-card,.cat,.why-card,.t-card,.pk,.cbox,.mv div,.form,.pk-steps li{background:rgba(255,255,255,.92);border-color:rgba(25,245,139,.24)}
+.stat{background:linear-gradient(160deg,#fff,rgba(25,245,139,.14));border-color:rgba(25,245,139,.28)}
+.stat b{background:linear-gradient(90deg,var(--neon-r),#ff7a45);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sv-card:hover,.cat:hover,.why-card:hover,.pk:hover,.t-card.cta-card:hover,.cbox:hover{border-color:var(--neon);box-shadow:0 0 0 1px var(--neon),0 0 28px rgba(25,245,139,.38),0 22px 50px -20px rgba(25,245,139,.5)}
+.t-card.cta-card{background:linear-gradient(160deg,#fff,rgba(25,245,139,.16))}
+.why-card .wi,.pk-i{background:linear-gradient(135deg,rgba(255,46,99,.14),rgba(25,245,139,.22))}
+.pk-steps b{background:var(--dark);color:var(--neon);box-shadow:0 0 12px rgba(25,245,139,.6)}
+.cap{border-color:rgba(25,245,139,.45);box-shadow:var(--shadow-s),0 0 26px rgba(25,245,139,.22)}
+.fld input,.fld select,.fld textarea{background:#f1faf5}
+.fld input:focus,.fld select:focus,.fld textarea:focus{border-color:var(--neon);background:#fff;box-shadow:0 0 0 4px rgba(25,245,139,.2),0 0 18px rgba(25,245,139,.35)}
+footer{background:linear-gradient(180deg,rgba(25,245,139,.09),rgba(165,107,255,.11))}
+.soc a{background:rgba(255,255,255,.9)}
+.soc a:hover{box-shadow:0 0 18px rgba(255,46,99,.5)}
+.wa-fab{animation:wapulse 2.2s infinite}
+@keyframes wapulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.6),0 14px 30px -10px rgba(37,211,102,.7)}100%{box-shadow:0 0 0 22px rgba(37,211,102,0),0 14px 30px -10px rgba(37,211,102,.7)}}
+
+/* ===== Lucknow illustrations ===== */
+.hs{position:relative;z-index:1}
+.lk{position:absolute;left:0;right:0;bottom:0;height:50%;z-index:0;pointer-events:none;overflow:hidden}
+.lk svg{width:100%;height:100%;display:block}
+.swiper-slide-active .lk svg{animation:lkrise 1.3s cubic-bezier(.2,.8,.2,1) both}
+@keyframes lkrise{from{transform:translateY(46px);opacity:0}to{transform:none;opacity:1}}
+.kite-i{animation:kite 6s ease-in-out infinite alternate}
+@keyframes kite{from{transform:translate(0,0) rotate(-7deg)}to{transform:translate(14px,-16px) rotate(7deg)}}
+.dban{position:absolute;top:0;left:0;right:0;height:150px;background:linear-gradient(180deg,rgba(25,245,139,.22),rgba(53,214,255,.10) 60%,rgba(255,255,255,0));overflow:hidden;pointer-events:none}
+.dban svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.dh{top:34px!important;z-index:2}
+@media(max-width:900px){.lk{height:38%}}
+
+/* Lucknow banner card inside hero panel */
+.hero-art{flex-direction:column;height:min(66vh,600px)}
+.lk-card{position:relative;flex:none;height:46%;margin:clamp(14px,2.2vw,22px) clamp(14px,2.2vw,22px) 0;border-radius:28px;overflow:hidden;background:linear-gradient(180deg,#8fe0ff 0,#cdf3ff 55%,#e9fff4 100%);box-shadow:inset 0 0 0 1px rgba(255,255,255,.7),0 0 28px rgba(53,214,255,.4)}
+.lk-card::before{content:"";position:absolute;right:11%;top:13%;width:44px;height:44px;border-radius:50%;background:#fff3b0;box-shadow:0 0 30px 10px rgba(255,214,90,.6)}
+.lkc,.lkc svg{width:100%;height:100%;display:block}
+.lk-lab{position:absolute;left:12px;bottom:10px;z-index:2;background:rgba(12,23,19,.84);color:var(--neon);font:700 11px var(--head);letter-spacing:.12em;text-transform:uppercase;padding:7px 12px;border-radius:999px;text-shadow:0 0 8px rgba(25,245,139,.8)}
+.hero-art .ap{flex:1;min-height:0;align-content:stretch;grid-auto-rows:1fr;padding:14px clamp(14px,2.2vw,22px) clamp(14px,2.2vw,22px)}
+.hero-art .ap>div{min-height:0}
+.hero-art .ap>div.has-img{min-height:0}
+@media(max-width:900px){
+  .hero-art{height:auto}
+  .lk-card{height:132px;margin:12px 12px 0;border-radius:22px}
+  .lk-lab{font-size:9.5px;padding:6px 10px;left:8px;bottom:8px}
+  .hero-art .ap{flex:none;grid-auto-rows:auto;padding:10px 12px 12px}
+  .hero-art .ap>div:nth-child(n+4){display:none}
+  .hero-art .ap>div.has-img{min-height:84px}
+}
+
+/* ===== light-theme fixes: no black/green blocks ===== */
+.marq{background:linear-gradient(90deg,rgba(25,245,139,.16),rgba(255,255,255,.9) 50%,rgba(255,46,99,.10));color:#4b5563;text-shadow:none;border-block:1px solid rgba(25,245,139,.3);padding:14px 0}
+.marq div{font:italic 400 1.5rem/1.2 var(--serif);letter-spacing:.02em;text-transform:none;gap:40px}
+.marq span{gap:40px}
+.marq span::after{content:"\2726";color:var(--neon-r);text-shadow:none;font-style:normal}
+.lk-lab{background:none;color:#3f4b57;font:italic 400 1.4rem/1 var(--serif);letter-spacing:.01em;text-transform:none;padding:0;border-radius:0;left:16px;bottom:12px;text-shadow:0 1px 0 rgba(255,255,255,.95),0 0 14px rgba(255,255,255,.95),0 0 4px rgba(255,255,255,.9)}
+@media(max-width:900px){.lk-lab{font-size:1.1rem;left:12px;bottom:8px;padding:0}}
+.fchip.on{background:linear-gradient(135deg,#19c96f,#2FA14F);border-color:transparent;color:#fff;box-shadow:0 8px 20px -8px rgba(25,245,139,.8)}
+.pk-steps b{background:linear-gradient(135deg,#ff2e63,#d62839);color:#fff;box-shadow:0 6px 14px -6px rgba(255,46,99,.7)}
+.circle-btn:hover{background:linear-gradient(135deg,#ff2e63,#d62839);border-color:transparent;color:#fff;box-shadow:0 8px 20px -8px rgba(255,46,99,.7)}
+
+.lk-lab{top:14px;bottom:auto;left:18px}
+@media(max-width:900px){.lk-lab{top:10px;bottom:auto;left:14px}}
+
+/* banner: no sun, small plain cream label */
+.lk-card::before{display:none}
+.lk-lab{font:600 12px/1.2 var(--body);letter-spacing:.04em;text-transform:none;color:#fffbea;text-shadow:0 1px 3px rgba(20,40,60,.55),0 0 8px rgba(20,40,60,.25);background:none;padding:0;border-radius:0;top:14px;bottom:auto;left:18px}
+@media(max-width:900px){.lk-lab{font-size:11px;top:10px;left:14px}}
+.lk-lab{display:none!important}
 </style>
 </head>
 <body>
@@ -460,6 +574,8 @@ window.__hideLoader=hide;setTimeout(hide,3000);window.addEventListener('error',f
 </header>
 <div class="drawer-ov" id="dov"></div>
 <aside class="drawer" id="drawer" aria-label="Mobile menu" aria-hidden="true" data-lenis-prevent>
+  <div class="dban" aria-hidden="true"></div>
+  <a href="#home" class="dh" aria-label="R.J. INDIA WMS - Home"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#D62839"/><path d="M32 12c11 0 20 9 20 20-11 0-20-9-20-20z" fill="#2FA14F"/><text x="30" y="47" font-size="21" font-weight="800" text-anchor="middle" fill="#fff" font-family="Sora,Arial">RJ</text></svg><span><b>R.J. INDIA WMS</b><small>WASTE MANAGEMENT SERVICES</small></span></a>
   <nav>
     <a href="#home">Home <small>01</small></a>
     <a href="#about">About Us <small>02</small></a>
@@ -471,8 +587,8 @@ window.__hideLoader=hide;setTimeout(hide,3000);window.addEventListener('error',f
   </nav>
   <div class="dc">
     <a class="t" href="tel:+917080170177">+91 7080170177</a>
-    <a class="t" href="tel:+918188899927">+91 8188899927</a>
-    <a class="t" href="mailto:rjindia191@gmail.com">rjindia191@gmail.com</a>
+    <a class="t" href="tel:+919415046061">+91 9415046061</a>
+    <a class="t" href="mailto:rjindiawastemanagement@gmail.com">rjindiawastemanagement@gmail.com</a>
     <a class="t" href="mailto:indianscrap.in@gmail.com">indianscrap.in@gmail.com</a>
     <span>Plot No. 33 &amp; 34, Raheem Nagar Dudauli, Sitapur Road, Lucknow, U.P. – 226021</span>
     <div class="dbtn">
@@ -606,7 +722,7 @@ window.__hideLoader=hide;setTimeout(hide,3000);window.addEventListener('error',f
 
 <!-- SERVICES -->
 <section class="sec" id="services"><div class="wrap">
-  <div class="sec-head row"><div><span class="eyebrow">Our Services</span><h2 class="split">What we <em>do.</em></h2><p class="lead reveal">From scrap purchasing to sorting and recycling. Drag the cards or use the arrows.</p></div>
+  <div class="sec-head row"><div><span class="eyebrow">Our Services</span><h2 class="split">What we <em>do.</em></h2><p class="lead reveal">Old appliances, e-waste, plastic and all metal scrap, from pickup to sorting and recycling. Drag the cards or use the arrows.</p></div>
   <div class="nav-arrows reveal"><button class="circle-btn" id="svPrev" aria-label="Previous services"><i data-lucide="arrow-left"></i></button><button class="circle-btn" id="svNext" aria-label="Next services"><i data-lucide="arrow-right"></i></button></div></div>
   <div class="swrap"><div class="swiper svc-swiper" id="svSw"><div class="swiper-wrapper" id="svList"></div><div class="swiper-scrollbar"></div></div></div>
 </div></section>
@@ -637,7 +753,7 @@ window.__hideLoader=hide;setTimeout(hide,3000);window.addEventListener('error',f
   <div class="q-side">
     <span class="eyebrow">Get a Quote</span><h2 class="split">Tell us what you <em>have.</em></h2>
     <p class="lead reveal">Share a few details about your scrap and we'll get back to you.</p>
-    <ul class="q-list reveal"><li><i data-lucide="phone"></i> +91 7080170177</li><li><i data-lucide="phone-call"></i> +91 8188899927</li><li><i data-lucide="mail"></i> rjindia191@gmail.com</li><li><i data-lucide="mail"></i> indianscrap.in@gmail.com</li></ul>
+    <ul class="q-list reveal"><li><i data-lucide="phone"></i> +91 7080170177</li><li><i data-lucide="phone-call"></i> +91 9415046061</li><li><i data-lucide="mail"></i> rjindiawastemanagement@gmail.com</li><li><i data-lucide="mail"></i> indianscrap.in@gmail.com</li></ul>
   </div>
   <form class="form reveal" id="qForm" novalidate>
     <div class="fg">
@@ -666,8 +782,8 @@ window.__hideLoader=hide;setTimeout(hide,3000);window.addEventListener('error',f
   <div class="contact">
     <div class="cinfo reveal">
       <div class="cbox"><div class="ci"><i data-lucide="phone"></i></div><div><small>Primary Mobile</small><a href="tel:+917080170177">+91 7080170177</a></div></div>
-      <div class="cbox"><div class="ci"><i data-lucide="phone-call"></i></div><div><small>Secondary Mobile</small><a href="tel:+918188899927">+91 8188899927</a></div></div>
-      <div class="cbox"><div class="ci"><i data-lucide="mail"></i></div><div><small>Email</small><a href="mailto:rjindia191@gmail.com">rjindia191@gmail.com</a></div></div>
+      <div class="cbox"><div class="ci"><i data-lucide="phone-call"></i></div><div><small>Secondary Mobile</small><a href="tel:+919415046061">+91 9415046061</a></div></div>
+      <div class="cbox"><div class="ci"><i data-lucide="mail"></i></div><div><small>Email</small><a href="mailto:rjindiawastemanagement@gmail.com">rjindiawastemanagement@gmail.com</a></div></div>
       <div class="cbox"><div class="ci"><i data-lucide="mail"></i></div><div><small>Email (Second)</small><a href="mailto:indianscrap.in@gmail.com">indianscrap.in@gmail.com</a></div></div>
       <div class="cbox"><div class="ci"><i data-lucide="map-pin"></i></div><div><small>Address</small><span class="v">Plot No. 33 &amp; 34, Raheem Nagar Dudauli, Sitapur Road, Lucknow, U.P. – 226021</span></div></div>
       <div class="cbox"><div class="ci"><i data-lucide="file-text"></i></div><div><small>GSTIN</small><span class="v">09AWVPA8103C1ZP</span></div></div>
@@ -683,10 +799,10 @@ window.__hideLoader=hide;setTimeout(hide,3000);window.addEventListener('error',f
     <div class="fbrand"><a href="#home" class="logo"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#D62839"/><path d="M32 12c11 0 20 9 20 20-11 0-20-9-20-20z" fill="#2FA14F"/><text x="30" y="47" font-size="21" font-weight="800" text-anchor="middle" fill="#fff" font-family="Sora,Arial">RJ</text></svg><span><b>R.J. INDIA</b><small>WASTE MANAGEMENT</small></span></a>
       <p>Responsible Scrap Collection. Sustainable Future.</p>
       <a class="btn green sm" href="https://wa.me/917080170177" target="_blank" rel="noopener">WhatsApp Us</a>
-      <div class="soc"><a href="https://wa.me/917080170177" target="_blank" rel="noopener" aria-label="WhatsApp"><i data-lucide="message-circle"></i></a><a href="tel:+917080170177" aria-label="Call"><i data-lucide="phone"></i></a><a href="mailto:rjindia191@gmail.com" aria-label="Email"><i data-lucide="mail"></i></a><a href="https://www.google.com/maps?q=Raheem+Nagar+Dudauli,+Sitapur+Road,+Lucknow" target="_blank" rel="noopener" aria-label="Map"><i data-lucide="map-pin"></i></a></div></div>
+      <div class="soc"><a href="https://wa.me/917080170177" target="_blank" rel="noopener" aria-label="WhatsApp"><i data-lucide="message-circle"></i></a><a href="tel:+917080170177" aria-label="Call"><i data-lucide="phone"></i></a><a href="mailto:rjindiawastemanagement@gmail.com" aria-label="Email"><i data-lucide="mail"></i></a><a href="https://www.google.com/maps?q=Raheem+Nagar+Dudauli,+Sitapur+Road,+Lucknow" target="_blank" rel="noopener" aria-label="Map"><i data-lucide="map-pin"></i></a></div></div>
     <div><h4>Quick Links</h4><ul><li><a href="#home">Home</a></li><li><a href="#about">About Us</a></li><li><a href="#process">Our Process</a></li><li><a href="#pickup">Pickup</a></li><li><a href="#quote">Get a Quote</a></li><li><a href="#contact">Contact</a></li></ul></div>
     <div><h4>Services</h4><ul id="fSv"></ul></div>
-    <div><h4>Contact</h4><ul><li><a href="tel:+917080170177">+91 7080170177</a></li><li><a href="tel:+918188899927">+91 8188899927</a></li><li><a href="mailto:rjindia191@gmail.com">rjindia191@gmail.com</a></li><li><a href="mailto:indianscrap.in@gmail.com">indianscrap.in@gmail.com</a></li><li>Plot No. 33 &amp; 34, Raheem Nagar Dudauli, Sitapur Road, Lucknow, U.P. – 226021</li><li>GSTIN: 09AWVPA8103C1ZP</li></ul></div>
+    <div><h4>Contact</h4><ul><li><a href="tel:+917080170177">+91 7080170177</a></li><li><a href="tel:+919415046061">+91 9415046061</a></li><li><a href="mailto:rjindiawastemanagement@gmail.com">rjindiawastemanagement@gmail.com</a></li><li><a href="mailto:indianscrap.in@gmail.com">indianscrap.in@gmail.com</a></li><li>Plot No. 33 &amp; 34, Raheem Nagar Dudauli, Sitapur Road, Lucknow, U.P. – 226021</li><li>GSTIN: 09AWVPA8103C1ZP</li></ul></div>
   </div>
   <div class="fbot"><span>© <span id="yr">2026</span> R.J. INDIA WASTE MANAGEMENT. All rights reserved.</span><span>Responsible Scrap Collection. Sustainable Future.</span></div>
 </div></footer>
@@ -716,7 +832,7 @@ window.__hideLoader=hide;setTimeout(hide,3000);window.addEventListener('error',f
 var RJ_IMAGES = {};
 // Add real customer testimonials here: {q:'text', who:'Name, Company'}
 var TESTIMONIALS = [];
-var WA = '917080170177', MAIL = 'rjindia191@gmail.com', MAIL2 = 'indianscrap.in@gmail.com';
+var WA = '917080170177', MAIL = 'rjindiawastemanagement@gmail.com', MAIL2 = 'indianscrap.in@gmail.com';
 
 (function(){
 'use strict';
@@ -732,7 +848,9 @@ var SERVICES=[
  {n:'Society Pickup',ic:'building-2',d:'Collection from housing societies and RWAs.',d2:'Collect old appliances and e-waste from many flats in one visit. Call us to plan the pickup day.'},
  {n:'Computer, CPU & Monitor Scrap',ic:'cpu',d:'Old computers, CPUs, monitors, laptops and mobiles.',d2:'Clearing out old computers or office systems? Share the details and we will arrange pickup.'},
  {n:'AC, Fridge & Cooler Scrap',ic:'air-vent',d:'Old air conditioners, refrigerators and coolers.',d2:'Split AC, window AC, fridge or cooler, we take them.'},
- {n:'Metal & Mixed Scrap',ic:'layers',d:'Metal, iron, steel and all types of scrap.',d2:'Alongside appliances, we deal in all types of scrap dealing and waste management.'},
+ {n:'E-Waste Scrap',ic:'circuit-board',d:'Electronic waste: computers, phones, boards, cables and more.',d2:'Old electronics and e-waste, share the details and we will arrange pickup.'},
+ {n:'Plastic Scrap',ic:'package',d:'Plastic scrap of different kinds.',d2:'Got plastic scrap? Tell us the type and approximate quantity.'},
+ {n:'All Metal Scrap',ic:'layers',d:'Iron, steel, aluminium, copper and all types of metal scrap.',d2:'We deal in all types of metal scrap, from small lots to bulk.'},
  {n:'Scrap Sorting & Recycling',ic:'recycle',d:'Sorting scrap into categories for recycling.',d2:'Material is separated by category so it can be recovered and reused.'}
 ];
 var CATS=[
@@ -746,7 +864,9 @@ var CATS=[
  {n:'TV',g:'Home Appliances',ic:'tv',d:'Old televisions of all types.'},
  {n:'Washing Machine',g:'Home Appliances',ic:'washing-machine',d:'Top load and front load washing machines.'},
  {n:'Other Home Appliances',g:'Home Appliances',ic:'microwave',d:'Other household appliances. Just ask.'},
- {n:'Metal & Mixed Scrap',g:'Metal',ic:'layers',d:'Metal, iron, steel and mixed scrap lots.'}
+ {n:'E-Waste',g:'Scrap',ic:'circuit-board',d:'Electronic waste of all kinds.'},
+ {n:'Plastic Scrap',g:'Scrap',ic:'package',d:'Plastic scrap of different kinds.'},
+ {n:'All Metal Scrap',g:'Scrap',ic:'layers',d:'Iron, steel, aluminium, copper and all other metal scrap.'}
 ];
 var WHY=[
  {n:'Professional Scrap Dealing',ic:'badge-check',d:'A dedicated business focused on all types of scrap dealing.'},
@@ -776,17 +896,66 @@ function px(id,w){return 'https://images.pexels.com/photos/'+id+'/pexels-photo-'
 /* Free stock photos (Pexels). To use your own, set RJ_IMAGES.cat0 = 'images/ac.jpg' etc. If a photo does not load, the icon tile is shown instead. */
 var PHOTO={ac:16848596,fridge:8583864,cooler:42220,cpu:31857028,pc:6804098,monitor:1714208,tv:1827054,wm:4700391,laptop:7888648,mobile:163065,home:5825422};
 var DEFAULT_IMG={cat0:px(PHOTO.ac),cat1:px(PHOTO.fridge),cat2:px(PHOTO.cooler),cat3:px(PHOTO.cpu),cat4:px(PHOTO.monitor),cat5:px(PHOTO.laptop),cat6:px(PHOTO.mobile),cat7:px(PHOTO.tv),cat8:px(PHOTO.wm),cat9:px(PHOTO.home),svc0:px(PHOTO.home),svc3:px(PHOTO.pc),svc4:px(PHOTO.ac)};
-function pimg(u,alt){return '<img loading="lazy" src="'+u+'" alt="'+(alt||'')+'" onerror="this.remove()">'}
+var LOCAL={cat2:'images/cooler.jpg',p_cooler:'images/cooler.jpg'};
+function pimg(u,alt,lk){var src=(lk&&LOCAL[lk])||u,fb=(src!==u)?u:'';return '<img loading="lazy" src="'+src+'" alt="'+(alt||'')+'"'+(fb?' data-fb="'+fb+'"':'')+' onerror="if(this.dataset.fb){var f=this.dataset.fb;this.dataset.fb=\'\';this.src=f}else this.remove()">'}
 function tile(icon){return '<div class="tile">'+ic(icon)+'</div>'}
-function media(key,icon,alt){var u=RJ_IMAGES[key]||DEFAULT_IMG[key];return tile(icon)+(u?pimg(u,alt):'')}
-function panel(p){return '<div class="ap '+p.c+'">'+p.i.map(function(x){var u=x[3]&&(RJ_IMAGES['p_'+x[3]]||px(PHOTO[x[3]],500));return u?'<div class="has-img">'+ic(x[0])+pimg(u,x[1])+'<b>'+x[1]+'</b></div>':'<div>'+ic(x[0])+'<b>'+x[1]+'</b>'+(x[2]?'<span>'+x[2]+'</span>':'')+'</div>'}).join('')+'</div>'}
+function media(key,icon,alt){var u=RJ_IMAGES[key]||DEFAULT_IMG[key];return tile(icon)+(u?pimg(u,alt,RJ_IMAGES[key]?'':key):'')}
+function panel(p){return '<div class="ap '+p.c+'">'+p.i.map(function(x){var u=x[3]&&(RJ_IMAGES['p_'+x[3]]||px(PHOTO[x[3]],500));return u?'<div class="has-img">'+ic(x[0])+pimg(u,x[1],RJ_IMAGES['p_'+x[3]]?'':'p_'+x[3])+'<b>'+x[1]+'</b></div>':'<div>'+ic(x[0])+'<b>'+x[1]+'</b>'+(x[2]?'<span>'+x[2]+'</span>':'')+'</div>'}).join('')+'</div>'}
 function ic(n){return '<i data-lucide="'+n+'"></i>'}
 function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;')}
 
 /* ---------- RENDER ---------- */
-$$('[data-panel]').forEach(function(el){var k=el.dataset.panel;el.innerHTML=RJ_IMAGES[k]?'<img loading="lazy" src="'+RJ_IMAGES[k]+'" alt="">':panel(PANELS[k])});
+var LKC={hero1:['rumi','Rumi Darwaza · Lucknow'],hero2:['imam','Bara Imambara · Lucknow'],hero3:['clock','Husainabad Ghanta Ghar · Lucknow']};
+$$('[data-panel]').forEach(function(el){var k=el.dataset.panel,c=LKC[k];el.innerHTML=(c?'<div class="lk-card"><div class="lkc" data-lk="'+c[0]+'"></div></div>':'')+(RJ_IMAGES[k]?'<img loading="lazy" src="'+RJ_IMAGES[k]+'" alt="">':panel(PANELS[k]))});
 
-$('#marq').innerHTML=(function(){var t=['AC','Fridge','Computer & CPU','Laptop & Mobile','Monitor & TV','Washing Machine','Cooler','Street Pickup','Society Pickup'],h='';for(var k=0;k<2;k++)h+='<span>'+t.map(function(x){return '<b>'+x+'</b>'}).join('<b style="color:var(--green)">/</b>')+'</span>';return h})();
+
+/* ---------- LUCKNOW ILLUSTRATIONS (Rumi Darwaza, Bara Imambara, Husainabad Clock Tower) ---------- */
+function LKsvg(type,cx,align,dark){
+  var A=dark?'#8fdcb7':'#bfeed6',B=dark?'#62c697':'#9fdcc0',C=dark?'#e9fff4':'#f4fbf7',P='#ffb3c6',G='#2FA14F',F=dark?'rgba(120,205,165,.5)':'rgba(159,220,192,.45)',o='';
+  function pa(x,yb,w,h,f){return '<path d="M'+(x-w/2)+','+yb+' V'+(yb-h*.55)+' Q'+(x-w/2)+','+(yb-h*.88)+' '+x+','+(yb-h)+' Q'+(x+w/2)+','+(yb-h*.88)+' '+(x+w/2)+','+(yb-h*.55)+' V'+yb+' Z" fill="'+f+'"/>'}
+  function dm(x,y,r,f){var t=y-r*1.55;return '<path d="M'+(x-r)+','+y+' Q'+(x-r)+','+(y-r*1.15)+' '+x+','+t+' Q'+(x+r)+','+(y-r*1.15)+' '+(x+r)+','+y+' Z" fill="'+f+'"/><path d="M'+x+','+t+' V'+(t-r*.55)+'" stroke="'+G+'" stroke-width="2.5" stroke-linecap="round"/><circle cx="'+x+'" cy="'+(t-r*.55)+'" r="3.2" fill="'+P+'"/>'}
+  function rc(x,y,w,h,f){return '<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="'+f+'"/>'}
+  function chh(x,y){return rc(x-12,y-24,3,24,B)+rc(x+9,y-24,3,24,B)+dm(x,y-24,14,A)}
+  function minar(x,top){return rc(x-11,top,22,320-top,B)+rc(x-14,top+34,28,5,A)+rc(x-14,top+74,28,5,A)+dm(x,top,13,A)}
+  function tree(x,k){return '<g transform="translate('+x+' 318) scale('+k+')"><rect x="-4" y="-34" width="8" height="34" fill="#8fc9a8"/><circle cy="-52" r="26" fill="#7fd6a4"/><circle cx="-15" cy="-40" r="17" fill="#6ccb97"/><circle cx="15" cy="-40" r="17" fill="#8fe0b2"/></g>'}
+  function kite(x,y,c){return '<g transform="translate('+x+' '+y+')"><g class="kite-i"><polygon points="0,-18 12,0 0,22 -12,0" fill="'+c+'"/><path d="M0,-18 V22 M-12,0 H12" stroke="#fff" stroke-opacity=".7" stroke-width="1.5"/><path d="M0,22 Q-12,52 -2,86" stroke="#7a8794" stroke-width="1.5" fill="none"/></g></g>'}
+  /* distant skyline */
+  [[70,230],[180,260],[700,250],[790,200],[880,255],[990,215],[1100,245],[1170,230]].forEach(function(q,i){o+=(i%2?rc(q[0]-11,q[1],22,320-q[1],F)+dm(q[0],q[1],13,F):rc(q[0]-34,q[1]+20,68,300-q[1],F)+dm(q[0],q[1]+20,30,F))});
+  o+=rc(0,312,1200,8,B)+tree(cx-330,.8)+tree(cx+330,.9)+tree(cx+420,.7);
+  var L='';var o2;
+  if(type==='rumi'){
+    L+=rc(cx-260,200,150,120,A)+rc(cx+110,200,150,120,A);
+    [-228,-185,-142].forEach(function(d){L+=pa(cx+d,300,24,44,C)+pa(cx-d,300,24,44,C)});
+    L+=chh(cx-235,200)+chh(cx-135,200)+chh(cx+235,200)+chh(cx+135,200);
+    L+=rc(cx-100,110,200,210,A)+minar(cx-105,100)+minar(cx+105,100);
+    L+=pa(cx,320,100,150,C)+pa(cx,320,66,118,'#e3f7ed');
+    [-52,0,52].forEach(function(d){L+=pa(cx+d,160,22,34,C)});
+    L+=rc(cx-100,205,200,6,P)+rc(cx-60,76,120,34,B)+pa(cx-30,106,18,26,C)+pa(cx+30,106,18,26,C)+pa(cx,106,18,26,C);
+    L+=dm(cx-82,110,16,A)+dm(cx+82,110,16,A)+dm(cx,76,42,A);
+  }else if(type==='imam'){
+    L+=rc(cx-300,300,600,20,B)+rc(cx-260,170,520,130,A)+rc(cx-260,160,520,10,B);
+    [[-170,62,100],[-85,62,100],[0,84,124],[85,62,100],[170,62,100]].forEach(function(a){L+=pa(cx+a[0],300,a[1],a[2],C)});
+    for(var i=-5;i<=5;i++)L+=pa(cx+i*46,214,14,28,C);
+    L+=rc(cx-260,236,520,5,P);
+    L+=chh(cx-220,160)+chh(cx+220,160)+dm(cx-130,160,28,A)+dm(cx+130,160,28,A)+dm(cx,160,54,A);
+    L+=minar(cx-272,110)+minar(cx+272,110);
+  }else{
+    L+=rc(cx-250,235,170,85,A)+rc(cx+80,235,170,85,A);
+    [-215,-170,-125].forEach(function(d){L+=pa(cx+d,310,26,50,C)+pa(cx-d,310,26,50,C)});
+    L+=dm(cx-165,235,26,A)+dm(cx+165,235,26,A);
+    L+=rc(cx-50,230,100,90,A)+pa(cx,320,40,66,C);
+    L+=rc(cx-34,110,68,125,A)+rc(cx-38,150,76,5,B)+rc(cx-38,195,76,5,P)+pa(cx,148,18,28,C);
+    L+=rc(cx-44,58,88,56,B)+'<circle cx="'+cx+'" cy="88" r="24" fill="#fff" stroke="'+G+'" stroke-width="3"/><path d="M'+cx+',88 V73 M'+cx+',88 L'+(cx+11)+',94" stroke="#1c2128" stroke-width="3" stroke-linecap="round"/>';
+    L+=rc(cx-36,44,72,14,A)+rc(cx-26,22,4,22,B)+rc(cx+22,22,4,22,B)+dm(cx,22,24,A);
+  }
+  o+='<g stroke="'+(dark?'#3fae7e':'#7cc9a2')+'" stroke-width="1.3" transform="translate('+cx+' 320) scale('+(type==='clock'?.8:type==='rumi'?.92:1)+') translate('+(-cx)+' -320)">'+L+'</g>';
+  o+=kite(cx+(type==='imam'?330:260),70,'#ff2e63')+kite(cx+470,120,'#35d6ff')+kite(cx-380,60,'#a56bff');
+  return '<svg viewBox="0 0 1200 320" preserveAspectRatio="'+(align||'xMidYMax slice')+'" aria-hidden="true">'+o+'</svg>';
+}
+function lkRender(){$$('.lkc').forEach(function(el){el.innerHTML=LKsvg(el.dataset.lk,600,'xMidYMax slice',true)});$$('.dban').forEach(function(el){el.innerHTML=LKsvg('rumi',900,'xMaxYMax slice')})}
+lkRender();
+
+$('#marq').innerHTML=(function(){var t=['AC','Fridge','Computer & CPU','Laptop & Mobile','Monitor & TV','Washing Machine','Cooler','E-Waste','Plastic Scrap','All Metal Scrap','Street Pickup','Society Pickup'],h='';for(var k=0;k<2;k++)h+='<span>'+t.map(function(x){return '<b>'+x+'</b>'}).join('<b style="color:var(--green)">/</b>')+'</span>';return h})();
 
 $('#svList').innerHTML=SERVICES.map(function(s,i){return '<div class="swiper-slide"><article class="sv-card"><div class="media" data-key="svc'+i+'">'+media('svc'+i,s.ic,s.n)+'</div><div class="bd"><h3>'+esc(s.n)+'</h3><p>'+esc(s.d)+'</p><button class="more" data-sv="'+i+'">Learn More '+ic('arrow-right')+'</button></div></article></div>'}).join('');
 $('#fSv').innerHTML=SERVICES.map(function(s,i){return '<li><a href="#services" data-sv="'+i+'">'+esc(s.n)+'</a></li>'}).join('');
@@ -801,9 +970,7 @@ $('#wyList').innerHTML=WHY.map(function(w,i){return '<div class="swiper-slide"><
 
 var tHtml='';
 if(TESTIMONIALS.length){tHtml=TESTIMONIALS.map(function(t){return '<div class="swiper-slide"><div class="t-card"><p class="q">“'+esc(t.q)+'”</p><span class="who">'+esc(t.who)+'</span></div></div>'}).join('')}
-else{tHtml=[['phone-call','Call us','Speak to us directly on +91 7080170177 or +91 8188899927.','tel:+917080170177','Call Now'],['message-circle','WhatsApp','Send us a message with photos of your scrap.','https://wa.me/'+WA,'Open WhatsApp'],['mail','Email','Write to rjindia191@gmail.com or indianscrap.in@gmail.com with your requirements.','mailto:'+MAIL+','+MAIL2,'Send Email'],['file-text','Quote form','Fill in our short form and we will get back to you.','#quote','Get a Quote']].map(function(c){return '<div class="swiper-slide"><div class="t-card cta-card"><div class="ico" style="position:static">'+ic(c[0])+'</div><h3>'+c[1]+'</h3><p>'+c[2]+'</p><a class="more" href="'+c[3]+'"'+(c[3].indexOf('http')===0?' target="_blank" rel="noopener"':'')+'>'+c[4]+' '+ic('arrow-right')+'</a></div></div>'}).join('')}
-$('#tsList').innerHTML=tHtml;
-
+else{tHtml=[['phone-call','Call us','Speak to us directly. Tap anywhere on this card to call.','tel:+917080170177','Call +91 7080170177','<a class="more x2" href="tel:+919415046061">or call +91 9415046061 '+ic('phone-call')+'</a>'],['message-circle','WhatsApp','Send us a message with photos of your scrap.','https://wa.me/'+WA,'Open WhatsApp'],['mail','Email','Write to us with your requirements.','mailto:'+MAIL+','+MAIL2,'Send Email','<span class="em2">rjindiawastemanagement@gmail.com<br>indianscrap.in@gmail.com</span>'],['file-text','Quote form','Fill in our short form and we will get back to you.','#quote','Get a Quote']].map(function(c){var ext=c[3].indexOf('http')===0;return '<div class="swiper-slide"><div class="t-card cta-card"><div class="ico" style="position:static">'+ic(c[0])+'</div><h3>'+c[1]+'</h3><p>'+c[2]+'</p>'+(c[5]||'')+'<a class="more stretch" href="'+c[3]+'"'+(ext?' target="_blank" rel="noopener"':'')+'>'+c[4]+' '+ic('arrow-right')+'</a></div></div>'}).join('')}
 $('#f-cat').innerHTML='<option value="">Select a category…</option>'+CATS.map(function(c){return '<option>'+c.n+'</option>'}).join('')+'<option>Other / Not sure</option>';
 $('#yr').textContent=new Date().getFullYear();
 var dots='';for(var d=0;d<7;d++)dots+='<i></i>';$('#sDots').innerHTML=dots;
