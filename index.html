@@ -409,6 +409,10 @@ footer li a{transition:color .3s}footer li a:hover{color:var(--red)}
 <div id="loader" aria-hidden="true"><div class="ld">
   <svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="#D62839"/><path d="M32 14c10 0 18 8 18 18-10 0-18-8-18-18z" fill="#2FA14F"/><text x="32" y="46" font-size="20" font-weight="800" text-anchor="middle" fill="#fff" font-family="Arial">RJ</text></svg>
   <b>R.J. INDIA</b><i></i></div></div>
+<script>
+(function(){function hide(){var l=document.getElementById('loader');if(l){l.classList.add('done');setTimeout(function(){l.style.display='none'},900)}}
+window.__hideLoader=hide;setTimeout(hide,3000);window.addEventListener('error',function(){setTimeout(hide,300)});window.addEventListener('load',function(){setTimeout(hide,1200)})})();
+</script>
 <div class="scroll-bar" id="sbar"></div>
 <div class="cur" id="cur"></div><div class="ring" id="ring"></div>
 
@@ -685,7 +689,7 @@ footer li a{transition:color .3s}footer li a:hover{color:var(--red)}
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
-<script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lucide@0.469.0/dist/umd/lucide.min.js"></script>
 <script>
 /* =========================================================
    SITE CONFIG (edit here)
@@ -812,7 +816,7 @@ $('#yr').textContent=new Date().getFullYear();
 var dots='';for(var d=0;d<8;d++)dots+='<i></i>';$('#sDots').innerHTML=dots;
 
 /* ---------- STORY SVG GENERATION ---------- */
-(function(){
+try{(function(){
   var seed=7;function rnd(){seed=(seed*16807)%2147483647;return seed/2147483647}
   var svg=$('#storySvg');if(!svg)return;
   var pal=['#f1f3f6','#e8ecf1','#fbe9ec','#e6f4ea'],h='',x=10;
@@ -846,7 +850,7 @@ var dots='';for(var d=0;d<8;d++)dots+='<i></i>';$('#sDots').innerHTML=dots;
   fx+='<g id="ring" transform="translate(620 170)" opacity="0"><g class="ringr">'+ring(0,0,52,['#2FA14F','#27914a','#D62839'])+'</g></g>';
   for(var g=0;g<3;g++)fx+='<rect class="ing" x="'+(790+g*38)+'" y="440" width="32" height="18" rx="3" fill="#c9d0d8" stroke="#9aa3ad"/>';
   $('#fx').innerHTML=fx;
-})();
+})();}catch(err){console.error(err)}
 
 /* ---------- UI: modal, drawer, lightbox ---------- */
 function lockScroll(on){if(lenis){on?lenis.stop():lenis.start()}document.documentElement.style.overflow=on&&!lenis?'hidden':''}
@@ -940,7 +944,7 @@ $('#gFilters').addEventListener('click',function(e){var b=e.target.closest('.fch
 })();
 
 /* ---------- SWIPERS ---------- */
-if(window.Swiper){
+if(window.Swiper){try{
   var hero=new Swiper('#heroSw',{effect:'fade',fadeEffect:{crossFade:true},speed:1100,loop:false,rewind:true,autoplay:{delay:7000,disableOnInteraction:false,pauseOnMouseEnter:true},grabCursor:true,
     navigation:{prevEl:'#hPrev',nextEl:'#hNext'},pagination:{el:'#heroPag',clickable:true,renderBullet:function(i,c){return '<button class="'+c+'" aria-label="Go to slide '+(i+1)+'">0'+(i+1)+'</button>'}},keyboard:{enabled:true},a11y:{enabled:true},
     on:{autoplayTimeLeft:function(s,t,p){$('#heroProg').style.width=((1-p)*100)+'%'},slideChange:function(s){animSlide(s.slides[s.activeIndex])}}});
@@ -950,7 +954,7 @@ if(window.Swiper){
   new Swiper('#wySw',Object.assign({},common,{slidesPerView:1.15,breakpoints:{640:{slidesPerView:2.1},1024:{slidesPerView:3.05}},navigation:{prevEl:'#wyPrev',nextEl:'#wyNext'},scrollbar:{el:'#wySw .swiper-scrollbar',draggable:true}}));
   new Swiper('#tsSw',{grabCursor:true,spaceBetween:22,slidesPerView:1.1,breakpoints:{700:{slidesPerView:2.1},1100:{slidesPerView:3}},navigation:{prevEl:'#tsPrev',nextEl:'#tsNext'},pagination:{el:'#tsSw .swiper-pagination',clickable:true}});
   new Swiper('#cfSw',{effect:'coverflow',grabCursor:true,centeredSlides:true,slidesPerView:'auto',loop:false,initialSlide:2,coverflowEffect:{rotate:28,stretch:0,depth:140,modifier:1,slideShadows:false}});
-}
+}catch(err){console.error(err)}}
 
 /* ---------- ANIMATION ---------- */
 function animSlide(sl){if(!hasGsap||reduce||!sl)return;
@@ -965,7 +969,7 @@ if(document.readyState==='complete')onLoad();else window.addEventListener('load'
 
 if(window.lucide)lucide.createIcons();
 
-if(hasGsap){
+if(hasGsap){try{
   gsap.registerPlugin(ScrollTrigger);
   if(window.Lenis&&!reduce){lenis=new Lenis({duration:1.15,easing:function(t){return Math.min(1,1.001-Math.pow(2,-10*t))},smoothWheel:true});
     lenis.on('scroll',ScrollTrigger.update);gsap.ticker.add(function(t){lenis.raf(t*1000)});gsap.ticker.lagSmoothing(0)}
@@ -1057,7 +1061,7 @@ if(hasGsap){
   }
   window.addEventListener('resize',function(){ScrollTrigger.refresh()});
   window.addEventListener('load',function(){ScrollTrigger.refresh()});
-}else{
+}catch(err){console.error(err);if(window.__hideLoader)__hideLoader()}}else{
   /* Fallback if animation CDN not reachable: show everything, basic smooth scroll */
   $$('[data-count]').forEach(function(el){el.textContent=el.dataset.count});
   $('#process').classList.add('static');
