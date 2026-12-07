@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, viewport-fit=cover">
 <title>R.J. INDIA WASTE MANAGEMENT | Old AC, Fridge, TV & Scrap Pickup, Lucknow</title>
 <meta name="description" content="R.J. INDIA WASTE MANAGEMENT, Lucknow: old AC, fridge, computer, CPU, monitor, TV, washing machine, cooler and home appliance scrap. Street pickup and society pickup.">
-<meta name="theme-color" content="#f4fbf7">
+<meta name="theme-color" content="#ffffff">
 <meta property="og:title" content="R.J. INDIA WASTE MANAGEMENT">
 <meta property="og:description" content="Responsible Scrap Collection. Sustainable Future. All types of scrap dealing in Lucknow, U.P.">
 <meta property="og:type" content="website">
@@ -534,6 +534,160 @@ footer{background:linear-gradient(180deg,rgba(25,245,139,.09),rgba(165,107,255,.
 .lk-lab{font:600 12px/1.2 var(--body);letter-spacing:.04em;text-transform:none;color:#fffbea;text-shadow:0 1px 3px rgba(20,40,60,.55),0 0 8px rgba(20,40,60,.25);background:none;padding:0;border-radius:0;top:14px;bottom:auto;left:18px}
 @media(max-width:900px){.lk-lab{font-size:11px;top:10px;left:14px}}
 .lk-lab{display:none!important}
+
+
+/* ===== hero background: real video (reel) / photo fallback ===== */
+.hero-bg{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none;background:#d9dde2}
+.hero-swiper{position:relative;z-index:2}
+.hbv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0;z-index:1}
+iframe.hbv{width:max(100%,177.78vh);height:max(100%,56.25vw);left:50%;top:50%;inset:auto;transform:translate(-50%,-50%)}
+.hero-bg.hasvid .hbp{display:none}
+.hbp{position:absolute;inset:0}
+.hbp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.08);animation:hbfade calc(var(--n,3)*7s) linear infinite}
+@keyframes hbfade{0%{opacity:0;transform:scale(1.08)}3%{opacity:1}16%{opacity:1}22%{opacity:0;transform:scale(1.2)}100%{opacity:0;transform:scale(1.2)}}
+.hbo{position:absolute;inset:0;z-index:2;background:linear-gradient(90deg,rgba(243,248,255,.9) 0,rgba(243,248,255,.62) 42%,rgba(243,248,255,.12) 100%),linear-gradient(180deg,rgba(243,248,255,.25),rgba(53,140,255,.10))}
+@media(max-width:700px){.hbo{background:linear-gradient(180deg,rgba(243,248,255,.7),rgba(243,248,255,.88) 55%,rgba(243,248,255,.95))}}
+@media(prefers-reduced-motion:reduce){.hbp img{animation:none}.hbp img:first-child{opacity:1}}
+
+/* =====================================================================
+   FINAL THEME: only 3 colours — white (bg) · red (icons/accents) · black (text)
+   ===================================================================== */
+:root{--bg:#ffffff;--bg2:#f5f6f7;--line:#e4e6e8;--ink:#0f1419;--r:14px;--grey:#5c5c5c;--red:#D62839;--red-d:#b81f2f;--green:#D62839;--green-d:#b81f2f;
+--neon:#D62839;--neon-r:#D62839;--neon-b:#D62839;--neon-v:#D62839;--dark:#111;--steel:#111;
+--shadow:0 24px 60px -28px rgba(17,17,17,.28);--shadow-s:0 10px 30px -16px rgba(17,17,17,.22);
+--glassfx:0 1px 0 #fff inset,0 10px 30px -18px rgba(17,17,17,.25)}
+body{background:#fff!important}
+:focus-visible{outline-color:var(--red)}
+.alt{background:#f5f6f7!important;border-block:1px solid #e4e6e8!important;box-shadow:none!important}
+.hero{background:#fff!important}
+
+/* ---- top bar ---- */
+.nav,.nav.solid{background:rgba(255,255,255,.92)!important;backdrop-filter:blur(14px)!important;-webkit-backdrop-filter:blur(14px)!important;border-bottom:1px solid #ececec!important;box-shadow:none!important}
+.logo small,.dh small{color:var(--red)!important}
+.menu a,.menu .l{color:#111!important;font-weight:600}
+.menu a:hover,.menu .on,.menu a.on{color:var(--red)!important}
+.menu .l::after{background:var(--red)!important;box-shadow:none!important;height:2px!important}
+.circle-btn,.burger{background:#fff!important;border:1px solid #111!important;box-shadow:none!important;color:#111!important}
+.circle-btn:hover,.burger:hover{background:var(--red)!important;border-color:var(--red)!important;color:#fff!important;box-shadow:none!important}
+.burger span,.burger i{background:#111!important}
+.scroll-bar{background:var(--red)!important;box-shadow:none!important}
+
+/* ---- text accents ---- */
+.eyebrow{color:#111!important}
+.eyebrow::before{background:var(--red)!important;box-shadow:none!important;height:2px!important;width:30px!important;border:0!important}
+h2 em,h1 em{background:none!important;-webkit-background-clip:border-box!important;background-clip:border-box!important;-webkit-text-fill-color:currentColor!important;color:var(--red)!important;text-shadow:none!important}
+.stat b{background:none!important;-webkit-text-fill-color:currentColor!important;color:var(--red)!important}
+
+/* ---- buttons ---- */
+.btn{border-radius:10px;box-shadow:none!important;letter-spacing:.01em}
+.btn::after{display:none!important}
+.btn.primary{background:var(--red)!important;color:#fff!important;border:1px solid var(--red)!important}
+.btn.primary:hover{background:#111!important;border-color:#111!important}
+.btn.green{background:#111!important;color:#fff!important;border:1px solid #111!important}
+.btn.green:hover{background:var(--red)!important;border-color:var(--red)!important}
+.btn.ghost{background:#fff!important;color:#111!important;border:1px solid #111!important}
+.btn.ghost:hover{background:#111!important;color:#fff!important}
+
+/* ---- marquee ---- */
+.marq{background:#fff!important;border-block:1px solid #111!important;box-shadow:none!important;color:#111!important;text-shadow:none!important;padding:14px 0!important}
+.marq div{font:italic 400 1.5rem/1.2 var(--serif)!important;letter-spacing:.01em!important;text-transform:none!important}
+.marq span::after{content:"\2726"!important;color:var(--red)!important;text-shadow:none!important;font-style:normal!important}
+.marq b[style]{color:var(--red)!important}
+
+/* ---- chips / tags ---- */
+.fchip{background:#fff!important;border:1px solid #d9d9d9!important;box-shadow:none!important;color:#111!important}
+.fchip:hover{border-color:var(--red)!important;box-shadow:none!important;color:var(--red)!important}
+.fchip.on{background:var(--red)!important;border-color:var(--red)!important;color:#fff!important;box-shadow:none!important}
+.tag{background:#111!important;color:#fff!important;border:0!important;box-shadow:none!important}
+.hero-pag .swiper-pagination-bullet{background:#111!important}
+.hero-pag .swiper-pagination-bullet-active{background:var(--red)!important;box-shadow:none!important}
+.swiper-scrollbar-drag{background:var(--red)!important}
+.story-dots{background:#fff!important;border:1px solid #e3e3e3!important;backdrop-filter:none!important}
+.story-dots i{background:#d4d4d4!important}
+.story-dots i.on{background:var(--red)!important;box-shadow:none!important}
+
+/* ---- panels, cards ---- */
+.hero-art,.about-panel{background:#fff!important;border:1px solid #ececec!important;box-shadow:var(--shadow)!important;backdrop-filter:none!important}
+.ap>div{background:#fff!important;border:1px solid #ececec!important;box-shadow:none!important}
+.ap>div:hover{border-color:var(--red)!important;box-shadow:0 10px 24px -14px rgba(214,40,57,.5)!important}
+.ap>div.has-img b{background:#fff!important;color:#111!important}
+.lk-card{background:linear-gradient(180deg,#f2f2f2,#fff 85%)!important;border:1px solid #ececec!important;box-shadow:none!important}
+.tile{background:#f6f6f6!important;color:var(--red)!important}
+.sv-card,.cat,.why-card,.t-card,.pk,.cbox,.mv div,.form,.pk-steps li,.cap,.stat,.t-card.cta-card{background:#fff!important;border:1px solid #ececec!important;box-shadow:0 1px 2px rgba(17,17,17,.04),0 18px 40px -26px rgba(17,17,17,.3)!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+.sv-card::before,.cat::before,.why-card::before,.pk::before,.cbox::before{display:none!important}
+.sv-card:hover,.cat:hover,.why-card:hover,.pk:hover,.t-card.cta-card:hover,.cbox:hover{border-color:var(--red)!important;box-shadow:0 22px 44px -24px rgba(214,40,57,.45)!important}
+.ico,.why-card .wi,.pk-i{background:#fff1f2!important;color:var(--red)!important;border:0!important;box-shadow:none!important}
+.t-card.cta-card:hover .ico{background:var(--red)!important;color:#fff!important}
+.ico svg,.wi svg,.pk-i svg,[data-lucide]{color:inherit}
+.why-card::after{background:var(--red)!important}
+.pk-steps b{background:var(--red)!important;color:#fff!important;box-shadow:none!important}
+.pk-l li::before{background:var(--red)!important}
+.cap .n,.story-count b{color:var(--red)!important}
+.mega{background:#fff!important;border:1px solid #ececec!important;box-shadow:var(--shadow)!important;backdrop-filter:none!important}
+.mi:hover{background:#fff5f5!important}
+.mbox,.map{border:1px solid #ececec!important;box-shadow:var(--shadow-s)!important}
+.fld input,.fld select,.fld textarea{background:#fff!important;border:1px solid #d9d9d9!important;box-shadow:none!important;color:#111}
+.fld input:focus,.fld select:focus,.fld textarea:focus{border-color:var(--red)!important;box-shadow:0 0 0 3px rgba(214,40,57,.15)!important}
+
+/* ---- drawer: clean, no illustration ---- */
+.dban{display:none!important}
+.drawer nav a:focus,.drawer nav a:focus-visible{outline:0!important}
+.drawer-ov{background:rgba(17,17,17,.45)!important}
+.drawer{background:#fff!important;backdrop-filter:none!important;border-left:0!important;padding:104px 32px 28px!important;box-shadow:-30px 0 80px -30px rgba(17,17,17,.35)!important}
+.dh{top:26px!important}
+.dh b{color:#111}
+.drawer nav a{font:600 clamp(1.5rem,6vw,1.9rem)/1.1 var(--head)!important;letter-spacing:-.01em;padding:16px 0!important;border-bottom:1px solid #ececec!important;color:#111}
+.drawer nav a:hover{color:var(--red)}
+.drawer nav a small{font:700 12px var(--head)!important;color:var(--red)!important;letter-spacing:.1em}
+.drawer .dc{color:#5c5c5c}
+.drawer .dc a.t{color:#111}
+
+/* ---- footer: black / white / red ---- */
+footer{background:#111!important;color:#bdbdbd!important;border-top:0!important;box-shadow:none!important}
+footer::before{display:none!important}
+footer h4,footer .logo b{color:#fff!important}
+footer .logo small{color:var(--red)!important}
+footer li,.fbrand p,.fbot{color:#bdbdbd!important}
+footer li a:hover{color:#fff!important;text-shadow:none!important}
+.fbot{border-top-color:#2a2a2a!important}
+.soc a{background:#1d1d1d!important;border:1px solid #333!important;color:#fff!important;box-shadow:none!important}
+.soc a:hover{background:var(--red)!important;border-color:var(--red)!important;box-shadow:none!important}
+.wa-fab{background:var(--red)!important;border:0!important}
+footer .btn.green,footer .btn.ghost{background:transparent!important;color:#fff!important;border:1px solid #fff!important}
+footer .btn.green:hover,footer .btn.ghost:hover{background:var(--red)!important;border-color:var(--red)!important}
+@keyframes wapulse{0%{box-shadow:0 0 0 0 rgba(214,40,57,.55)}100%{box-shadow:0 0 0 22px rgba(214,40,57,0)}}
+
+/* ===== soft bluish background tint (theme colours/fonts unchanged) ===== */
+:root{--bg:#f3f8fe;--bg2:#e9f2fc;--line:#dce7f4}
+body{background:linear-gradient(180deg,#f6faff 0,#eef5fd 100%)!important;background-attachment:fixed!important}
+.alt{background:#eaf2fc!important;border-block:1px solid #d6e3f2!important}
+.hero{background:radial-gradient(900px 600px at 85% 0,#e1eefc 0,transparent 65%),linear-gradient(180deg,#f6faff,#eef5fd)!important}
+.hbo{background:linear-gradient(90deg,rgba(243,248,254,.94) 0,rgba(243,248,254,.78) 45%,rgba(243,248,254,.4) 100%)!important}
+@media(max-width:700px){.hbo{background:linear-gradient(180deg,rgba(243,248,254,.7),rgba(243,248,254,.88) 55%,rgba(243,248,254,.95))!important}}
+.sky-a,.sky-b{background:linear-gradient(#dcebfb 0,#f1f7fe 65%,#f6faff 100%)!important}
+.nav,.nav.solid{background:rgba(246,250,255,.9)!important;border-bottom:1px solid #dce7f4!important}
+.lk-card{background:linear-gradient(180deg,#d9eafb,#f3f8fe 85%)!important;border-color:#d6e3f2!important}
+.hero-art,.about-panel{background:linear-gradient(160deg,#ffffff,#e7f1fc)!important;border-color:#d6e3f2!important}
+.ap>div,.sv-card,.cat,.why-card,.t-card,.pk,.cbox,.mv div,.form,.pk-steps li,.cap,.stat,.t-card.cta-card,.mega{border-color:#dce7f4!important}
+.tile{background:#eaf2fc!important}
+.marq{background:#f6faff!important}
+.fld input,.fld select,.fld textarea{border-color:#cfdced!important}
+.ico,.why-card .wi,.pk-i{background:#fff0f1!important}
+.story-dots{border-color:#d6e3f2!important}
+
+/* hero video: white editorial overlay, Lucknow stays visible on the right */
+.hbo{background:linear-gradient(90deg,rgba(255,255,255,.93) 0,rgba(255,255,255,.7) 42%,rgba(255,255,255,.18) 100%)!important}
+@media(max-width:700px){.hbo{background:linear-gradient(180deg,rgba(255,255,255,.72),rgba(255,255,255,.88) 55%,rgba(255,255,255,.95))!important}}
+/* editorial details: uppercase eyebrows, flat image-top cards, square-ish radii */
+.eyebrow{font-weight:700;letter-spacing:.22em}
+.sv-card,.cat,.why-card,.t-card,.pk,.cbox,.form,.cap,.mega,.stat{border-radius:14px!important}
+.hero-art,.about-panel{border-radius:22px!important}
+.fchip{border-radius:8px!important}
+.tag{border-radius:4px!important}
+.marq{background:#0f1419!important;color:#fff!important;border-block:0!important}
+.marq span::after{color:var(--red)!important}
+.marq b[style]{color:#fff!important}
+.nav,.nav.solid{background:rgba(255,255,255,.94)!important}
 </style>
 </head>
 <body>
@@ -558,11 +712,11 @@ window.__hideLoader=hide;setTimeout(hide,3000);window.addEventListener('error',f
     <nav aria-label="Primary">
       <ul class="menu" id="menu">
         <li><a class="l" href="#home" data-sec="home">Home</a></li>
+        <li><a class="l" href="#pickup" data-sec="pickup">Pickup</a></li>
+        <li><a class="l" href="#process" data-sec="process">Our Process</a></li>
+        <li class="has-mega"><button class="l" data-sec="categories" aria-expanded="false" aria-haspopup="true" aria-controls="mega-ct">What We Take <i data-lucide="chevron-down"></i></button><div class="mega" id="mega-ct" role="menu"></div></li>
         <li><a class="l" href="#about" data-sec="about">About Us</a></li>
         <li class="has-mega"><button class="l" data-sec="services" aria-expanded="false" aria-haspopup="true" aria-controls="mega-sv">Services <i data-lucide="chevron-down"></i></button><div class="mega" id="mega-sv" role="menu"></div></li>
-        <li class="has-mega"><button class="l" data-sec="categories" aria-expanded="false" aria-haspopup="true" aria-controls="mega-ct">What We Take <i data-lucide="chevron-down"></i></button><div class="mega" id="mega-ct" role="menu"></div></li>
-        <li><a class="l" href="#process" data-sec="process">Our Process</a></li>
-        <li><a class="l" href="#pickup" data-sec="pickup">Pickup</a></li>
         <li><a class="l" href="#contact" data-sec="contact">Contact</a></li>
       </ul>
     </nav>
@@ -578,11 +732,11 @@ window.__hideLoader=hide;setTimeout(hide,3000);window.addEventListener('error',f
   <a href="#home" class="dh" aria-label="R.J. INDIA WMS - Home"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#D62839"/><path d="M32 12c11 0 20 9 20 20-11 0-20-9-20-20z" fill="#2FA14F"/><text x="30" y="47" font-size="21" font-weight="800" text-anchor="middle" fill="#fff" font-family="Sora,Arial">RJ</text></svg><span><b>R.J. INDIA WMS</b><small>WASTE MANAGEMENT SERVICES</small></span></a>
   <nav>
     <a href="#home">Home <small>01</small></a>
-    <a href="#about">About Us <small>02</small></a>
-    <a href="#services">Services <small>03</small></a>
+    <a href="#pickup">Pickup <small>02</small></a>
+    <a href="#process">Our Process <small>03</small></a>
     <a href="#categories">What We Take <small>04</small></a>
-    <a href="#process">Our Process <small>05</small></a>
-    <a href="#pickup">Pickup <small>06</small></a>
+    <a href="#about">About Us <small>05</small></a>
+    <a href="#services">Services <small>06</small></a>
     <a href="#contact">Contact <small>07</small></a>
   </nav>
   <div class="dc">
@@ -606,7 +760,7 @@ window.__hideLoader=hide;setTimeout(hide,3000);window.addEventListener('error',f
       <div class="swiper-slide"><div class="wrap hs">
         <div class="tx"><span class="eyebrow">Lucknow · Old Appliance Pickup</span>
           <h1><span class="ln"><span>Old AC, fridge</span></span><span class="ln"><span>or TV at home?</span></span><span class="ln"><span><em>We pick it up.</em></span></span></h1>
-          <p class="hp">AC, fridge, computer, TV, washing machine, cooler and more. Street pickup and society pickup from R.J. India Waste Management.</p>
+          <p class="hp">AC scrap, fridge scrap, computer scrap, TV scrap, washing machine scrap, cooler scrap and more. Street pickup and society pickup from R.J. India Waste Management.</p>
           <div class="cta"><a class="btn primary magnetic" href="#quote">Book a Pickup <i data-lucide="arrow-right"></i></a><a class="btn ghost magnetic" href="#categories">See What We Take</a></div></div>
         <div class="hero-art" data-panel="hero1"></div></div></div>
       <div class="swiper-slide"><div class="wrap hs">
@@ -633,31 +787,12 @@ window.__hideLoader=hide;setTimeout(hide,3000);window.addEventListener('error',f
 
 <div class="marq" aria-hidden="true"><div id="marq"></div></div>
 
-<!-- ABOUT -->
-<section class="sec" id="about"><div class="wrap about">
-  <div class="about-vis reveal"><div class="about-panel" data-panel="about"></div></div>
-  <div>
-    <span class="eyebrow">About Us</span>
-    <h2 class="split">Scrap dealing, done <em>responsibly.</em></h2>
-    <p class="lead reveal"><strong>R.J. INDIA WASTE MANAGEMENT</strong> is engaged in all types of scrap dealing and waste management, based on Sitapur Road, Lucknow. We focus on old home appliances and e-waste, with street pickup and society pickup.</p>
-    <div class="mv reveal">
-      <div><h3><i data-lucide="target"></i> Mission</h3><p>Responsible scrap collection.</p></div>
-      <div><h3><i data-lucide="sprout"></i> Vision</h3><p>A sustainable future.</p></div>
-    </div>
-    <div class="stats reveal">
-      <div class="stat"><b data-count="7">0</b><span>Services</span></div>
-      <div class="stat"><b data-count="7">0</b><span>Items We Take</span></div>
-      <div class="stat"><b data-count="2">0</b><span>Direct Phone Lines</span></div>
-    </div>
-  </div>
-</div></section>
-
 <!-- PICKUP -->
 <section class="sec alt" id="pickup"><div class="wrap">
   <div class="sec-head"><span class="eyebrow">Doorstep Pickup</span><h2 class="split">Street pickup. <em>Society pickup.</em></h2><p class="lead reveal">Old AC, fridge, TV, computer or washing machine lying at home? Call us and we will arrange the pickup.</p></div>
   <div class="pk-grid reveal">
     <article class="pk"><div class="pk-i"><i data-lucide="map-pin"></i></div><h3>Local Street Pickup</h3><p>Got an old appliance at home? We collect it from your street or doorstep.</p>
-      <ul class="pk-l"><li>AC, fridge, cooler and washing machine</li><li>TV, monitor, CPU, laptop and mobile</li><li>Other home appliances</li></ul>
+      <ul class="pk-l"><li>AC, fridge, cooler and washing machine scrap</li><li>TV, monitor, CPU, laptop and mobile scrap</li><li>Other home appliance scrap</li></ul>
       <a class="btn primary sm" href="#quote">Book a Pickup <i data-lucide="arrow-right"></i></a></article>
     <article class="pk"><div class="pk-i"><i data-lucide="building-2"></i></div><h3>Society Pickup</h3><p>Housing society or RWA? Collect old appliances and e-waste from many flats in one visit.</p>
       <ul class="pk-l"><li>Good for apartments and housing societies</li><li>Many flats, one visit</li><li>Call us to plan the pickup day</li></ul>
@@ -720,26 +855,12 @@ window.__hideLoader=hide;setTimeout(hide,3000);window.addEventListener('error',f
   </div>
 </section>
 
-<!-- SERVICES -->
-<section class="sec" id="services"><div class="wrap">
-  <div class="sec-head row"><div><span class="eyebrow">Our Services</span><h2 class="split">What we <em>do.</em></h2><p class="lead reveal">Old appliances, e-waste, plastic and all metal scrap, from pickup to sorting and recycling. Drag the cards or use the arrows.</p></div>
-  <div class="nav-arrows reveal"><button class="circle-btn" id="svPrev" aria-label="Previous services"><i data-lucide="arrow-left"></i></button><button class="circle-btn" id="svNext" aria-label="Next services"><i data-lucide="arrow-right"></i></button></div></div>
-  <div class="swrap"><div class="swiper svc-swiper" id="svSw"><div class="swiper-wrapper" id="svList"></div><div class="swiper-scrollbar"></div></div></div>
-</div></section>
-
 <!-- CATEGORIES -->
 <section class="sec alt" id="categories">
   <div class="wrap sec-head"><span class="eyebrow">What We Take</span><h2 class="split">Old appliances, <em>we take them.</em></h2><p class="lead reveal">AC, fridge, computers, TVs and more. Filter by type, then scroll or drag sideways.</p></div>
   <div class="wrap"><div class="filters" id="filters" role="group" aria-label="Filter scrap categories"></div></div>
   <div class="hscroll" id="catList" tabindex="0" aria-label="Scrap categories"></div>
 </section>
-
-<!-- WHY -->
-<section class="sec" id="why"><div class="wrap">
-  <div class="sec-head row"><div><span class="eyebrow">Why Choose Us</span><h2 class="split">Built on <em>trust.</em></h2></div>
-  <div class="nav-arrows reveal"><button class="circle-btn" id="wyPrev" aria-label="Previous"><i data-lucide="arrow-left"></i></button><button class="circle-btn" id="wyNext" aria-label="Next"><i data-lucide="arrow-right"></i></button></div></div>
-  <div class="swrap"><div class="swiper why-swiper" id="wySw"><div class="swiper-wrapper" id="wyList"></div><div class="swiper-scrollbar"></div></div></div>
-</div></section>
 
 <!-- TESTIMONIALS -->
 <section class="sec" id="voices"><div class="wrap">
@@ -774,6 +895,39 @@ window.__hideLoader=hide;setTimeout(hide,3000);window.addEventListener('error',f
       <div class="row"><a class="btn green sm" id="okWa" target="_blank" rel="noopener" href="#">Open WhatsApp</a><a class="btn ghost sm" id="okMail" href="#">Send by Email</a><button class="btn ghost sm" type="button" id="okNew">New Enquiry</button></div>
     </div>
   </form>
+</div></section>
+
+<!-- ABOUT -->
+<section class="sec" id="about"><div class="wrap about">
+  <div class="about-vis reveal"><div class="about-panel" data-panel="about"></div></div>
+  <div>
+    <span class="eyebrow">About Us</span>
+    <h2 class="split">Scrap dealing, done <em>responsibly.</em></h2>
+    <p class="lead reveal"><strong>R.J. INDIA WASTE MANAGEMENT</strong> is engaged in all types of scrap dealing and waste management, based on Sitapur Road, Lucknow. We focus on old home appliances and e-waste, with street pickup and society pickup.</p>
+    <div class="mv reveal">
+      <div><h3><i data-lucide="target"></i> Mission</h3><p>Responsible scrap collection.</p></div>
+      <div><h3><i data-lucide="sprout"></i> Vision</h3><p>A sustainable future.</p></div>
+    </div>
+    <div class="stats reveal">
+      <div class="stat"><b data-count="7">0</b><span>Services</span></div>
+      <div class="stat"><b data-count="7">0</b><span>Items We Take</span></div>
+      <div class="stat"><b data-count="2">0</b><span>Direct Phone Lines</span></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- SERVICES -->
+<section class="sec alt" id="services"><div class="wrap">
+  <div class="sec-head row"><div><span class="eyebrow">Our Services</span><h2 class="split">What we <em>do.</em></h2><p class="lead reveal">Old appliances, e-waste, plastic and all metal scrap, from pickup to sorting and recycling. Drag the cards or use the arrows.</p></div>
+  <div class="nav-arrows reveal"><button class="circle-btn" id="svPrev" aria-label="Previous services"><i data-lucide="arrow-left"></i></button><button class="circle-btn" id="svNext" aria-label="Next services"><i data-lucide="arrow-right"></i></button></div></div>
+  <div class="swrap"><div class="swiper svc-swiper" id="svSw"><div class="swiper-wrapper" id="svList"></div><div class="swiper-scrollbar"></div></div></div>
+</div></section>
+
+<!-- WHY -->
+<section class="sec" id="why"><div class="wrap">
+  <div class="sec-head row"><div><span class="eyebrow">Why Choose Us</span><h2 class="split">Built on <em>trust.</em></h2></div>
+  <div class="nav-arrows reveal"><button class="circle-btn" id="wyPrev" aria-label="Previous"><i data-lucide="arrow-left"></i></button><button class="circle-btn" id="wyNext" aria-label="Next"><i data-lucide="arrow-right"></i></button></div></div>
+  <div class="swrap"><div class="swiper why-swiper" id="wySw"><div class="swiper-wrapper" id="wyList"></div><div class="swiper-scrollbar"></div></div></div>
 </div></section>
 
 <!-- CONTACT -->
@@ -854,17 +1008,17 @@ var SERVICES=[
  {n:'Scrap Sorting & Recycling',ic:'recycle',d:'Sorting scrap into categories for recycling.',d2:'Material is separated by category so it can be recovered and reused.'}
 ];
 var CATS=[
- {n:'AC',g:'Cooling',ic:'air-vent',d:'Split and window air conditioners.'},
- {n:'Fridge',g:'Cooling',ic:'refrigerator',d:'Old refrigerators of all sizes.'},
- {n:'Cooler',g:'Cooling',ic:'fan',d:'Air coolers and similar cooling units.'},
- {n:'Computer & CPU',g:'Computers & Phones',ic:'cpu',d:'Desktop computers, CPUs and office systems.'},
- {n:'Monitor',g:'Computers & Phones',ic:'monitor',d:'Computer monitors and screens.'},
- {n:'Laptop',g:'Computers & Phones',ic:'laptop',d:'Old and used laptops.'},
- {n:'Mobile Phone',g:'Computers & Phones',ic:'smartphone',d:'Old and used mobile phones.'},
- {n:'TV',g:'Home Appliances',ic:'tv',d:'Old televisions of all types.'},
- {n:'Washing Machine',g:'Home Appliances',ic:'washing-machine',d:'Top load and front load washing machines.'},
- {n:'Other Home Appliances',g:'Home Appliances',ic:'microwave',d:'Other household appliances. Just ask.'},
- {n:'E-Waste',g:'Scrap',ic:'circuit-board',d:'Electronic waste of all kinds.'},
+ {n:'AC Scrap',g:'Cooling',ic:'air-vent',d:'Split and window air conditioners.'},
+ {n:'Fridge Scrap',g:'Cooling',ic:'refrigerator',d:'Old refrigerators of all sizes.'},
+ {n:'Cooler Scrap',g:'Cooling',ic:'fan',d:'Air coolers and similar cooling units.'},
+ {n:'Computer & CPU Scrap',g:'Computers & Phones',ic:'cpu',d:'Desktop computers, CPUs and office systems.'},
+ {n:'Monitor Scrap',g:'Computers & Phones',ic:'monitor',d:'Computer monitors and screens.'},
+ {n:'Laptop Scrap',g:'Computers & Phones',ic:'laptop',d:'Old and used laptops.'},
+ {n:'Mobile Phone Scrap',g:'Computers & Phones',ic:'smartphone',d:'Old and used mobile phones.'},
+ {n:'TV Scrap',g:'Home Appliances',ic:'tv',d:'Old televisions of all types.'},
+ {n:'Washing Machine Scrap',g:'Home Appliances',ic:'washing-machine',d:'Top load and front load washing machines.'},
+ {n:'Other Home Appliances Scrap',g:'Home Appliances',ic:'microwave',d:'Other household appliances. Just ask.'},
+ {n:'E-Waste Scrap',g:'Scrap',ic:'circuit-board',d:'Electronic waste of all kinds.'},
  {n:'Plastic Scrap',g:'Scrap',ic:'package',d:'Plastic scrap of different kinds.'},
  {n:'All Metal Scrap',g:'Scrap',ic:'layers',d:'Iron, steel, aluminium, copper and all other metal scrap.'}
 ];
@@ -877,7 +1031,7 @@ var WHY=[
  {n:'Easy Contact & Enquiry',ic:'phone-call',d:'Two phone lines, WhatsApp, email and a simple quote form.'}
 ];
 var PANELS={
- hero1:{c:'',i:[['air-vent','AC','','ac'],['refrigerator','Fridge','','fridge'],['tv','TV','','tv'],['washing-machine','Washing Machine','','wm'],['fan','Cooler','','cooler'],['cpu','Computer / CPU','','cpu'],['monitor','Monitor','','monitor'],['laptop','Laptop','','laptop'],['smartphone','Mobile','','mobile']]},
+ hero1:{c:'',i:[['air-vent','AC Scrap','','ac'],['refrigerator','Fridge Scrap','','fridge'],['tv','TV Scrap','','tv'],['washing-machine','Washing Machine Scrap','','wm'],['fan','Cooler Scrap','','cooler'],['cpu','Computer / CPU Scrap','','cpu'],['monitor','Monitor Scrap','','monitor'],['laptop','Laptop Scrap','','laptop'],['smartphone','Mobile Scrap','','mobile']]},
  hero2:{c:'two',i:[['map-pin','Street Pickup','Collected from your home or street'],['building-2','Society Pickup','Many flats, one visit']]},
  hero3:{c:'',i:[['phone-call','Call us'],['truck','We pick up'],['recycle','Recycled']]},
  about:{c:'two',i:[['map-pin','Street Pickup'],['building-2','Society Pickup'],['indian-rupee','Scrap Purchase'],['recycle','Recycling']]}
@@ -905,11 +1059,11 @@ function ic(n){return '<i data-lucide="'+n+'"></i>'}
 function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;')}
 
 /* ---------- RENDER ---------- */
-var LKC={hero1:['rumi','Rumi Darwaza · Lucknow'],hero2:['imam','Bara Imambara · Lucknow'],hero3:['clock','Husainabad Ghanta Ghar · Lucknow']};
+var LKC={};  /* hero illustration removed: Lucknow video/photo is the hero background now */
 $$('[data-panel]').forEach(function(el){var k=el.dataset.panel,c=LKC[k];el.innerHTML=(c?'<div class="lk-card"><div class="lkc" data-lk="'+c[0]+'"></div></div>':'')+(RJ_IMAGES[k]?'<img loading="lazy" src="'+RJ_IMAGES[k]+'" alt="">':panel(PANELS[k]))});
 
 
-/* ---------- LUCKNOW ILLUSTRATIONS (Rumi Darwaza, Bara Imambara, Husainabad Clock Tower) ---------- */
+/* ---------- LUCKNOW ILLUSTRATIONS (Rumi Darwaza, Bara Imambara, Ekana Stadium) ---------- */
 function LKsvg(type,cx,align,dark){
   var A=dark?'#8fdcb7':'#bfeed6',B=dark?'#62c697':'#9fdcc0',C=dark?'#e9fff4':'#f4fbf7',P='#ffb3c6',G='#2FA14F',F=dark?'rgba(120,205,165,.5)':'rgba(159,220,192,.45)',o='';
   function pa(x,yb,w,h,f){return '<path d="M'+(x-w/2)+','+yb+' V'+(yb-h*.55)+' Q'+(x-w/2)+','+(yb-h*.88)+' '+x+','+(yb-h)+' Q'+(x+w/2)+','+(yb-h*.88)+' '+(x+w/2)+','+(yb-h*.55)+' V'+yb+' Z" fill="'+f+'"/>'}
@@ -921,17 +1075,32 @@ function LKsvg(type,cx,align,dark){
   function kite(x,y,c){return '<g transform="translate('+x+' '+y+')"><g class="kite-i"><polygon points="0,-18 12,0 0,22 -12,0" fill="'+c+'"/><path d="M0,-18 V22 M-12,0 H12" stroke="#fff" stroke-opacity=".7" stroke-width="1.5"/><path d="M0,22 Q-12,52 -2,86" stroke="#7a8794" stroke-width="1.5" fill="none"/></g></g>'}
   /* distant skyline */
   [[70,230],[180,260],[700,250],[790,200],[880,255],[990,215],[1100,245],[1170,230]].forEach(function(q,i){o+=(i%2?rc(q[0]-11,q[1],22,320-q[1],F)+dm(q[0],q[1],13,F):rc(q[0]-34,q[1]+20,68,300-q[1],F)+dm(q[0],q[1]+20,30,F))});
-  o+=rc(0,312,1200,8,B)+tree(cx-330,.8)+tree(cx+330,.9)+tree(cx+420,.7);
+  o+=rc(0,312,1200,8,B)+((type==='rumi'||type==='ekana')?tree(cx-420,.8)+tree(cx+430,.7):tree(cx-330,.8)+tree(cx+330,.9)+tree(cx+420,.7));
   var L='';var o2;
   if(type==='rumi'){
-    L+=rc(cx-260,200,150,120,A)+rc(cx+110,200,150,120,A);
-    [-228,-185,-142].forEach(function(d){L+=pa(cx+d,300,24,44,C)+pa(cx-d,300,24,44,C)});
-    L+=chh(cx-235,200)+chh(cx-135,200)+chh(cx+235,200)+chh(cx+135,200);
-    L+=rc(cx-100,110,200,210,A)+minar(cx-105,100)+minar(cx+105,100);
-    L+=pa(cx,320,100,150,C)+pa(cx,320,66,118,'#e3f7ed');
-    [-52,0,52].forEach(function(d){L+=pa(cx+d,160,22,34,C)});
-    L+=rc(cx-100,205,200,6,P)+rc(cx-60,76,120,34,B)+pa(cx-30,106,18,26,C)+pa(cx+30,106,18,26,C)+pa(cx,106,18,26,C);
-    L+=dm(cx-82,110,16,A)+dm(cx+82,110,16,A)+dm(cx,76,42,A);
+    var D='#3f8f72',W='rgba(255,255,255,.35)';
+    function merl(x0,x1,y,f){var r='';for(var x=x0;x<x1-8;x+=14)r+='<path d="M'+x+','+y+' h9 v-6 q-4.5,-7 -9,0 z" fill="'+f+'"/>';return r}
+    function win(x,yb,w,h){return pa(x,yb,w+8,h+6,C)+pa(x,yb-1,w,h,D)}
+    function twr(x){var r=rc(x-28,128,56,184,A)+rc(x-28,136,9,176,W)+rc(x-32,126,64,9,B)+rc(x-32,194,64,6,P)+rc(x-32,252,64,5,B);
+      r+=win(x,176,14,26)+win(x,242,14,30)+pa(x,312,34,66,C)+pa(x,312,24,56,D);
+      r+=rc(x-20,100,4,26,B)+rc(x+16,100,4,26,B)+rc(x-2,100,4,26,B)+dm(x,100,22,A);return r}
+    /* wings */
+    L+=rc(cx-272,176,150,136,A)+rc(cx+122,176,150,136,A)+merl(cx-272,cx-122,176,A)+merl(cx+122,cx+272,176,A);
+    L+=rc(cx-272,224,150,4,P)+rc(cx+122,224,150,4,P)+rc(cx-272,170,150,6,B)+rc(cx+122,170,150,6,B);
+    [-250,-210,-170].forEach(function(d){L+=win(cx+d,216,16,26)+win(cx-d,216,16,26)});
+    [-248,-205,-162].forEach(function(d){L+=pa(cx+d,312,38,76,C)+pa(cx+d,312,28,68,D)+pa(cx-d,312,38,76,C)+pa(cx-d,312,28,68,D)});
+    L+=twr(cx-298)+twr(cx+298);
+    /* central gateway */
+    L+=rc(cx-128,120,256,192,A)+rc(cx-140,120,16,192,B)+rc(cx+124,120,16,192,B)+rc(cx-128,120,256,6,B)+merl(cx-128,cx+128,120,A);
+    [-96,-64,-32,0,32,64,96].forEach(function(d){L+=win(cx+d,156,16,26)});
+    L+=rc(cx-128,160,256,5,P);
+    function ap(x,yb,w,h){return 'M'+(x-w/2)+','+yb+' V'+(yb-h*.55)+' Q'+(x-w/2)+','+(yb-h*.88)+' '+x+','+(yb-h)+' Q'+(x+w/2)+','+(yb-h*.88)+' '+(x+w/2)+','+(yb-h*.55)+' V'+yb}
+    L+=pa(cx,312,186,146,B)+'<path d="'+ap(cx,312,172,138)+'" fill="none" stroke="'+C+'" stroke-width="6" stroke-dasharray="1 7" stroke-linecap="round"/>';
+    L+=pa(cx,312,150,128,C)+pa(cx,312,128,112,D)+pa(cx,312,86,92,'#2c6f58')+pa(cx,312,60,76,'#e3f7ed')+pa(cx,312,30,50,'#9fdcc0');
+    /* pavilion + chhatris */
+    L+=rc(cx-46,84,92,36,B)+rc(cx-46,84,92,5,A)+pa(cx-26,116,20,28,C)+pa(cx,116,20,28,C)+pa(cx+26,116,20,28,C);
+    L+=dm(cx,84,34,A)+chh(cx-102,120)+chh(cx+102,120);
+    L+=rc(cx-150,306,300,6,B);
   }else if(type==='imam'){
     L+=rc(cx-300,300,600,20,B)+rc(cx-260,170,520,130,A)+rc(cx-260,160,520,10,B);
     [[-170,62,100],[-85,62,100],[0,84,124],[85,62,100],[170,62,100]].forEach(function(a){L+=pa(cx+a[0],300,a[1],a[2],C)});
@@ -940,22 +1109,29 @@ function LKsvg(type,cx,align,dark){
     L+=chh(cx-220,160)+chh(cx+220,160)+dm(cx-130,160,28,A)+dm(cx+130,160,28,A)+dm(cx,160,54,A);
     L+=minar(cx-272,110)+minar(cx+272,110);
   }else{
-    L+=rc(cx-250,235,170,85,A)+rc(cx+80,235,170,85,A);
-    [-215,-170,-125].forEach(function(d){L+=pa(cx+d,310,26,50,C)+pa(cx-d,310,26,50,C)});
-    L+=dm(cx-165,235,26,A)+dm(cx+165,235,26,A);
-    L+=rc(cx-50,230,100,90,A)+pa(cx,320,40,66,C);
-    L+=rc(cx-34,110,68,125,A)+rc(cx-38,150,76,5,B)+rc(cx-38,195,76,5,P)+pa(cx,148,18,28,C);
-    L+=rc(cx-44,58,88,56,B)+'<circle cx="'+cx+'" cy="88" r="24" fill="#fff" stroke="'+G+'" stroke-width="3"/><path d="M'+cx+',88 V73 M'+cx+',88 L'+(cx+11)+',94" stroke="#1c2128" stroke-width="3" stroke-linecap="round"/>';
-    L+=rc(cx-36,44,72,14,A)+rc(cx-26,22,4,22,B)+rc(cx+22,22,4,22,B)+dm(cx,22,24,A);
+    var TL='#18b5a8',TD='#0e8f86',WH='#f6f9fa',SV='#dfe6ea',ST='#7d8791';
+    function mast(x,h,w){var t=312-h;return rc(x-2,t,4,h,ST)+rc(x-w/2,t-26,w,26,'#cfd6dc')+'<path d="M'+(x-w/2)+','+(t-13)+' h'+w+' M'+(x-w/6)+','+(t-26)+' v26 M'+(x+w/6)+','+(t-26)+' v26" stroke="'+ST+'" stroke-width="1.5"/>'+'<circle cx="'+(x-w/3)+'" cy="'+(t-19)+'" r="2.4" fill="#fff6c8"/><circle cx="'+x+'" cy="'+(t-19)+'" r="2.4" fill="#fff6c8"/><circle cx="'+(x+w/3)+'" cy="'+(t-19)+'" r="2.4" fill="#fff6c8"/><circle cx="'+(x-w/3)+'" cy="'+(t-7)+'" r="2.4" fill="#fff6c8"/><circle cx="'+x+'" cy="'+(t-7)+'" r="2.4" fill="#fff6c8"/><circle cx="'+(x+w/3)+'" cy="'+(t-7)+'" r="2.4" fill="#fff6c8"/>'}
+    var cid='ek'+Math.round(cx);
+    var roof='M'+(cx-330)+',252 Q'+(cx-300)+',156 '+cx+',134 Q'+(cx+300)+',156 '+(cx+330)+',252 Z';
+    L+=mast(cx-340,236,46)+mast(cx-120,270,42)+mast(cx+120,270,42)+mast(cx+340,236,46);
+    L+='<clipPath id="'+cid+'"><path d="'+roof+'"/></clipPath><path d="'+roof+'" fill="'+TL+'"/><g clip-path="url(#'+cid+')">';
+    for(var k=-11;k<=11;k++){var bx=cx+k*30;L+='<path d="M'+(cx+k*7)+',128 L'+(bx-9)+',256 L'+(bx+9)+',256 Z" fill="'+(k%2?WH:TD)+'"/>'}
+    L+='<path d="M'+(cx-330)+',252 Q'+(cx-300)+',156 '+cx+',134" fill="none" stroke="rgba(255,255,255,.5)" stroke-width="3"/></g>';
+    /* rim + facade */
+    L+=rc(cx-336,248,672,10,WH)+rc(cx-330,258,660,54,SV)+rc(cx-330,258,660,6,WH)+rc(cx-330,288,660,3,TD);
+    for(var a=-10;a<=10;a++){L+=pa(cx+a*31,312,22,44,WH)+pa(cx+a*31,312,15,38,TD)}
+    /* white stair towers at both ends */
+    [-1,1].forEach(function(d){var x=cx+d*306;L+=rc(x-26,226,52,86,WH)+'<ellipse cx="'+x+'" cy="226" rx="26" ry="7" fill="#fff"/>'+rc(x-26,270,52,3,SV)+rc(x-26,298,52,3,SV)+rc(x-26,226,9,86,'rgba(120,135,150,.18)')});
   }
-  o+='<g stroke="'+(dark?'#3fae7e':'#7cc9a2')+'" stroke-width="1.3" transform="translate('+cx+' 320) scale('+(type==='clock'?.8:type==='rumi'?.92:1)+') translate('+(-cx)+' -320)">'+L+'</g>';
+  o+='<g stroke="'+'#2FA14F'+'" stroke-width="1.3" transform="translate('+cx+' 320) scale('+(1)+') translate('+(-cx)+' -320)">'+L+'</g>';
   o+=kite(cx+(type==='imam'?330:260),70,'#ff2e63')+kite(cx+470,120,'#35d6ff')+kite(cx-380,60,'#a56bff');
   return '<svg viewBox="0 0 1200 320" preserveAspectRatio="'+(align||'xMidYMax slice')+'" aria-hidden="true">'+o+'</svg>';
 }
 function lkRender(){$$('.lkc').forEach(function(el){el.innerHTML=LKsvg(el.dataset.lk,600,'xMidYMax slice',true)});$$('.dban').forEach(function(el){el.innerHTML=LKsvg('rumi',900,'xMaxYMax slice')})}
+
 lkRender();
 
-$('#marq').innerHTML=(function(){var t=['AC','Fridge','Computer & CPU','Laptop & Mobile','Monitor & TV','Washing Machine','Cooler','E-Waste','Plastic Scrap','All Metal Scrap','Street Pickup','Society Pickup'],h='';for(var k=0;k<2;k++)h+='<span>'+t.map(function(x){return '<b>'+x+'</b>'}).join('<b style="color:var(--green)">/</b>')+'</span>';return h})();
+$('#marq').innerHTML=(function(){var t=['AC Scrap','Fridge Scrap','Computer & CPU Scrap','Laptop & Mobile Scrap','Monitor & TV Scrap','Washing Machine Scrap','Cooler Scrap','E-Waste Scrap','Plastic Scrap','All Metal Scrap','Street Pickup','Society Pickup'],h='';for(var k=0;k<2;k++)h+='<span>'+t.map(function(x){return '<b>'+x+'</b>'}).join('<b style="color:var(--green)">/</b>')+'</span>';return h})();
 
 $('#svList').innerHTML=SERVICES.map(function(s,i){return '<div class="swiper-slide"><article class="sv-card"><div class="media" data-key="svc'+i+'">'+media('svc'+i,s.ic,s.n)+'</div><div class="bd"><h3>'+esc(s.n)+'</h3><p>'+esc(s.d)+'</p><button class="more" data-sv="'+i+'">Learn More '+ic('arrow-right')+'</button></div></article></div>'}).join('');
 $('#fSv').innerHTML=SERVICES.map(function(s,i){return '<li><a href="#services" data-sv="'+i+'">'+esc(s.n)+'</a></li>'}).join('');
@@ -998,8 +1174,8 @@ try{(function(){
   $('#workers').innerHTML=worker(1640,'#2FA14F')+worker(1700,'#D62839');
   var fac='<rect x="2750" y="300" width="470" height="162" fill="#e8edf3"/><rect x="2750" y="300" width="470" height="22" fill="#D62839"/><rect x="2790" y="375" width="120" height="87" rx="6" fill="#cfd6de"/><text x="2985" y="352" text-anchor="middle" font-family="Sora,Arial" font-weight="800" font-size="22" fill="#2FA14F" letter-spacing="3">RECYCLING FACILITY</text>';
   fac+='<g transform="translate(2985 410)"><g class="fgear">'+gear(0,0,40,10,'#9aa8b8')+'</g></g><g transform="translate(3068 430)"><g class="fgear2">'+gear(0,0,28,8,'#2FA14F')+'</g></g>';
-  var bc=[['#8a5444','AC'],['#8a96a6','FRIDGE'],['#D62839','TV'],['#2FA14F','E-WASTE']];
-  bc.forEach(function(b,i){var bx=3240+i*82;fac+='<g transform="translate('+bx+' 462)"><rect x="0" y="-86" width="66" height="86" rx="6" fill="#fff" stroke="'+b[0]+'" stroke-width="4"/><rect class="bfill" x="4" y="-82" width="58" height="78" rx="3" fill="'+b[0]+'" opacity=".85"/><rect x="-5" y="-96" width="76" height="12" rx="5" fill="'+b[0]+'"/><text x="33" y="-100" text-anchor="middle" font-family="Sora,Arial" font-weight="800" font-size="11" fill="'+b[0]+'">'+b[1]+'</text></g>'});
+  var bc=[['#8a5444','AC SCRAP'],['#8a96a6','FRIDGE SCRAP'],['#D62839','TV SCRAP'],['#2FA14F','E-WASTE SCRAP']];
+  bc.forEach(function(b,i){var bx=3240+i*82;fac+='<g transform="translate('+bx+' 462)"><rect x="0" y="-86" width="66" height="86" rx="6" fill="#fff" stroke="'+b[0]+'" stroke-width="4"/><rect class="bfill" x="4" y="-82" width="58" height="78" rx="3" fill="'+b[0]+'" opacity=".85"/><rect x="-5" y="-96" width="76" height="12" rx="5" fill="'+b[0]+'"/><text x="33" y="-100" text-anchor="middle" font-family="Sora,Arial" font-weight="800" font-size="9" fill="'+b[0]+'">'+b[1]+'</text></g>'});
   $('#facility').innerHTML=fac;
   var pk='';[3680,3790,3900,4050,4170,4290,4520,4640].forEach(function(tx,i){pk+='<g transform="translate('+tx+' 466)"><g class="tg">'+tree(0,0,.8+(i%3)*.22)+'</g></g>'});
   for(var f=0;f<26;f++){pk+='<circle cx="'+(3620+f*45)+'" cy="'+(478+(f%3)*8)+'" r="4" fill="'+(f%2?'#D62839':'#ffd23f')+'" class="fl"/>'}
