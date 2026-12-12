@@ -840,6 +840,43 @@ footer .btn.green:hover{background:#1ebe5b!important}
   .hs .cta{flex-wrap:nowrap;gap:10px}
   .hs .cta .btn{flex:1;justify-content:center;padding:13px 10px;font-size:14px;white-space:nowrap}
 }
+
+/* ===== hero cards: softer / faded so the photo stays the focus, same position on every slide ===== */
+.hero-art{background:rgba(255,255,255,.16)!important;border:1px solid rgba(255,255,255,.55)!important;box-shadow:0 18px 50px -30px rgba(15,35,70,.35)!important;backdrop-filter:blur(10px)!important;-webkit-backdrop-filter:blur(10px)!important}
+.hero-art .ap>div{opacity:.8;border-color:rgba(255,255,255,.6)!important;box-shadow:none!important;transition:opacity .3s}
+.hero-art .ap>div:hover{opacity:1}
+@media(max-width:640px){
+  .hs .hero-art{align-self:end;margin-top:12px;min-height:118px;border-radius:26px}
+  .hs .hero-art .ap{min-height:118px;align-content:stretch;grid-auto-rows:1fr;padding:12px}
+  .hs .hero-art .ap>div,.hs .hero-art .ap>div.has-img{min-height:92px}
+}
+
+/* ===== lighter white-faded banner + green buttons (no red backgrounds) ===== */
+:root{--btn-g:#1f9d4d;--btn-gd:#17803d}
+.mapov{background:linear-gradient(90deg,rgba(255,255,255,.95) 0,rgba(255,255,255,.8) 42%,rgba(255,255,255,.42) 85%),linear-gradient(180deg,rgba(255,255,255,.5) 0,rgba(255,255,255,.12) 30%,rgba(255,255,255,.2) 100%)!important}
+.aglow{opacity:.25!important}
+@media(max-width:640px){.mapov{background:linear-gradient(180deg,rgba(255,255,255,.9) 0,rgba(255,255,255,.7) 28%,rgba(255,255,255,.42) 46%,rgba(255,255,255,.4) 80%,rgba(255,255,255,.65) 100%)!important}}
+.btn.primary,.btn.primary:focus{background:var(--btn-g)!important;border-color:var(--btn-g)!important;color:#fff!important;box-shadow:0 10px 24px -12px rgba(31,157,77,.7)!important}
+.btn.primary:hover{background:var(--btn-gd)!important;border-color:var(--btn-gd)!important}
+.btn.green,.btn.green:hover{box-shadow:0 10px 24px -12px rgba(37,211,102,.7)!important}
+.fchip.on{background:var(--btn-g)!important;border-color:var(--btn-g)!important;color:#fff!important}
+.pk-steps b{background:var(--btn-g)!important;color:#fff!important}
+.circle-btn:hover,.burger:hover,.hero .circle-btn:hover{background:var(--btn-g)!important;border-color:var(--btn-g)!important;color:#fff!important}
+.soc a:hover{background:var(--btn-g)!important;border-color:var(--btn-g)!important}
+.t-card.cta-card:hover .ico{background:var(--btn-g)!important;color:#fff!important}
+.wa-fab{box-shadow:0 14px 30px -10px rgba(37,211,102,.7)!important}
+.ok .tick{background:var(--btn-g)!important;color:#fff!important}
+.mi:hover{background:#eef9f1!important}
+.menu .l::after{background:var(--btn-g)!important}
+.menu a:hover,.menu .on,.menu a.on{color:var(--btn-gd)!important}
+.drawer nav a:hover,.drawer nav a:hover small{color:var(--btn-gd)!important}
+.eyebrow::before{background:var(--btn-g)!important}
+.scroll-bar,.swiper-scrollbar-drag,.why-card::after{background:var(--btn-g)!important}
+.sv-card:hover .ico,.cat:hover .ico{background:var(--btn-g)!important;color:#fff!important}
+.story-dots i.on,.swiper-pagination-bullet-active,.cur{background:var(--btn-g)!important}
+.hscroll::-webkit-scrollbar-thumb{background:var(--btn-g)!important}
+.ld i::after{background:var(--btn-g)!important}
+.hero-prog i{background:#fff!important}
 </style>
 </head>
 <body>
